@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-sky",
+      "description": "A beautiful blue sky with fluffy white clouds.",
+      "imageUrl": "https://picsum.photos/seed/101/1200/600",
+      "imageHint": "sky clouds"
+    },
+    {
+      "id": "brazil-map",
+      "description": "A stylized map of Brazil showing its different regions.",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "brazil map"
+    },
+    {
+      "id": "clock-sun",
+      "description": "A clock superimposed on a sunny sky, representing time and weather.",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "clock sun"
+    },
+    {
+      "id": "wind-vanes",
+      "description": "Wind vanes on a rooftop, indicating wind direction.",
+      "imageUrl": "https://picsum.photos/seed/104/600/400",
+      "imageHint": "wind vanes"
+    },
+    {
+      "id": "stormy-sky",
+      "description": "A dramatic stormy sky with dark clouds and lightning.",
+      "imageUrl": "https://picsum.photos/seed/105/600/400",
+      "imageHint": "storm lightning"
+    },
+    {
+      "id": "cloud-formation",
+      "description": "A close-up view of a large white cloud formation.",
+      "imageUrl": "https://picsum.photos/seed/106/600/400",
+      "imageHint": "cloud formation"
+    },
+    {
+      "id": "cloud-types-chart",
+      "description": "An illustrative chart showing different types of clouds.",
+      "imageUrl": "https://picsum.photos/seed/107/600/400",
+      "imageHint": "cloud chart"
+    },
+    {
+      "id": "weather-forecast-bg",
+      "description": "A background image suitable for a weather forecast, with a mix of sun and clouds.",
+      "imageUrl": "https://picsum.photos/seed/108/600/400",
+      "imageHint": "weather forecast"
+    },
+    {
+      "id": "about-us-image",
+      "description": "An abstract image representing data and information.",
+      "imageUrl": "https://picsum.photos/seed/109/600/400",
+      "imageHint": "abstract data"
+    },
+    {
+      "id": "legal-document",
+      "description": "A person reading a legal document.",
+      "imageUrl": "https://picsum.photos/seed/110/600/400",
+      "imageHint": "legal document"
+    },
+    {
+      "id": "cirrus-clouds",
+      "description": "High-altitude, wispy cirrus clouds in a clear blue sky.",
+      "imageUrl": "https://picsum.photos/seed/111/400/300",
+      "imageHint": "cirrus clouds"
+    },
+    {
+      "id": "cumulus-clouds",
+      "description": "Fluffy, cotton-like cumulus clouds on a sunny day.",
+      "imageUrl": "https://picsum.photos/seed/112/400/300",
+      "imageHint": "cumulus clouds"
+    },
+    {
+      "id": "stratus-clouds",
+      "description": "A gray, horizontal layer of stratus clouds, covering the entire sky.",
+      "imageUrl": "https://picsum.photos/seed/113/400/300",
+      "imageHint": "stratus clouds"
+    },
+    {
+      "id": "nimbus-clouds",
+      "description": "Dark, gray nimbus clouds that are associated with precipitation.",
+      "imageUrl": "https://picsum.photos/seed/114/400/300",
+      "imageHint": "nimbus clouds"
+    }
+  ]
 }

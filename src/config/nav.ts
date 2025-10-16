@@ -1,0 +1,85 @@
+import {
+  type LucideIcon,
+  Home,
+  Globe,
+  Clock,
+  Sliders,
+  Wind,
+  Cloud,
+  CloudSun,
+  CalendarDays,
+  Sun,
+} from 'lucide-react';
+
+export interface NavItem {
+  title: string;
+  href: string;
+  icon: LucideIcon;
+  description: string;
+}
+
+export const navItems: NavItem[] = [
+  {
+    title: 'Página Inicial',
+    href: '/',
+    icon: Home,
+    description: 'Navegue pelas principais seções do aplicativo.',
+  },
+  {
+    title: 'Climas do Brasil',
+    href: '/climas-do-brasil',
+    icon: Globe,
+    description: 'Informações sobre os diferentes climas do Brasil.',
+  },
+  {
+    title: 'Tempo e Clima',
+    href: '/tempo-e-clima',
+    icon: Clock,
+    description: 'Diferenças entre os conceitos de tempo e clima.',
+  },
+  {
+    title: 'Fatores Climáticos',
+    href: '/fatores-climaticos',
+    icon: Sliders,
+    description: 'Fatores que influenciam o clima.',
+  },
+  {
+    title: 'Fenômenos Climáticos',
+    href: '/fenomenos-climaticos',
+    icon: Wind,
+    description: 'Descrições de diferentes fenômenos climáticos.',
+  },
+  {
+    title: 'Sobre as Nuvens',
+    href: '/sobre-as-nuvens',
+    icon: Cloud,
+    description: 'O que são as nuvens e como se formam.',
+  },
+  {
+    title: 'Tipos de Nuvens',
+    href: '/tipos-de-nuvens',
+    icon: CloudSun,
+    description: 'Descrições dos diferentes tipos de nuvens.',
+  },
+  {
+    title: 'Previsão do Clima',
+    href: '/previsao-do-clima',
+    icon: CalendarDays,
+    description: 'Exibição de dados de previsão do tempo.',
+  },
+];
+
+export const footerNavItems: { title: string; href: string }[] = [
+  {
+    title: 'Sobre o Aplicativo',
+    href: '/sobre',
+  },
+  {
+    title: 'Termos de Uso',
+    href: '/termos-de-uso',
+  },
+  {
+    title: 'Política de Privacidade',
+    href: '/politica-de-privacidade',
+  },
+];
