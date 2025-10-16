@@ -12,7 +12,6 @@ import {
 import { Separator } from '@/components/ui/separator';
 import {
   Sun,
-  Wind,
   Search,
   Loader,
   Thermometer,
@@ -138,13 +137,13 @@ export default function PrevisaoDoClimaPage() {
                 </div>
                 <div className="flex gap-4 sm:gap-6 text-sm text-muted-foreground">
                   <div className="flex items-center gap-2">
-                    <Thermometer className="w-4 h-4 text-red-500" />
+                    <Thermometer className="w-4 h-4 text-orange-500" />
                     <span>
                       Máx: {weatherData.previsao[0].maxima}°
                     </span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Thermometer className="w-4 h-4 text-blue-500" />
+                    <Thermometer className="w-4 h-4 text-sky-500" />
                     <span>
                       Mín: {weatherData.previsao[0].minima}°
                     </span>

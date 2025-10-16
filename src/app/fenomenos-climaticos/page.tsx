@@ -30,7 +30,9 @@ export default function FenomenosClimaticosPage() {
             <Card key={item.name} className="flex flex-col">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2 text-lg">
-                  <Icon className="h-5 w-5 text-primary" />
+                  <div className="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-primary/10 text-primary">
+                    <Icon className="h-5 w-5" />
+                  </div>
                   {item.name}
                 </CardTitle>
               </CardHeader>
