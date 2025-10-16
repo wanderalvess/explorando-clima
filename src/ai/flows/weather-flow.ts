@@ -48,6 +48,12 @@ const weatherFlow = ai.defineFlow(
         return null;
       }
       const citySearchXml = await citySearchResponse.text();
+      
+      if (!citySearchXml || citySearchXml.trim() === '') {
+        console.error('Empty response from city list API for:', city);
+        return null;
+      }
+
       const citySearchResult = await parseStringPromise(citySearchXml, {
         explicitArray: false,
         ignoreAttrs: true,
