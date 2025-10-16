@@ -8,6 +8,7 @@ import {
   Cloud,
   CloudSun,
   CalendarDays,
+  Search,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -23,6 +24,12 @@ export const navItems: NavItem[] = [
     href: '/',
     icon: Home,
     description: 'Navegue pelas principais seções do aplicativo.',
+  },
+  {
+    title: 'Pesquisar Cidade',
+    href: '/pesquisar-cidade',
+    icon: Search,
+    description: 'Pesquise e veja a previsão do tempo para sua cidade.',
   },
   {
     title: 'Climas do Brasil',
