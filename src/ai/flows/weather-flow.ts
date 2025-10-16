@@ -38,11 +38,10 @@ const weatherFlow = ai.defineFlow(
   },
   async ({ city }) => {
     try {
-      // Normalize city name: remove accents and spaces
+      // Normalize city name: remove accents, keep spaces
       const normalizedCity = city
         .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '')
-        .replace(/\s+/g, '');
+        .replace(/[\u0300-\u036f]/g, '');
 
       // 1. Find city ID
       const citySearchUrl = `http://servicos.cptec.inpe.br/XML/listaCidades?city=${encodeURIComponent(
