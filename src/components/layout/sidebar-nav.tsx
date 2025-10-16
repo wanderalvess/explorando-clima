@@ -37,10 +37,10 @@ export function SidebarNav() {
                   isActive={pathname === item.href}
                   tooltip={item.title}
                 >
-                  <>
+                  <Link href={item.href}>
                     <item.icon />
                     <span>{item.title}</span>
-                  </>
+                  </Link>
                 </SidebarMenuButton>
               </Link>
             </SidebarMenuItem>
