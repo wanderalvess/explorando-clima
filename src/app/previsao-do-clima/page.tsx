@@ -146,7 +146,7 @@ export default function PrevisaoDoClimaPage() {
                   <div className="flex items-center gap-2">
                     <Thermometer className="w-4 h-4 text-blue-500" />
                     <span>
-                      Mín: {weatherData.preiso[0].minima}°
+                      Mín: {weatherData.previsao[0].minima}°
                     </span>
                   </div>
                 </div>
