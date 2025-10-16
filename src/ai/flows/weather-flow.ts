@@ -80,6 +80,11 @@ const weatherFlow = ai.defineFlow(
 
       const forecast = forecastResult.cidade;
 
+      if (!forecast) {
+        console.error('Forecast data not found for city ID:', cityId);
+        return null;
+      }
+
       return {
         nome: forecast.nome,
         uf: forecast.uf,
