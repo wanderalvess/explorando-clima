@@ -1,3 +1,4 @@
+
 export const content = {
   'climas-do-brasil': {
     title: 'Climas do Brasil',
@@ -144,32 +145,32 @@ export const content = {
         types: [
           {
             name: 'Cirrus (Ci)',
-            description: 'Nuvens finas e delicadas, muitas vezes em forma de filamentos ou penas, que se formam em altitudes elevadas. Elas são compostas principalmente de cristais de gelo.',
+            description: 'Nuvens altas e finas, como pinceladas de plumas no céu, compostas de cristais de gelo. São delicadas e indicam tempo bom, mas podem preceder mudanças climáticas.',
             image: 'https://i.postimg.cc/5tLdF8V8/cirrus1.jpg'
           },
           {
             name: 'Cirrus Castellanus (Ci cas)',
-            description: 'Cirrus bastante denso na forma de pequenas torres ou massas arredondadas e fibrosas que se erguem de uma base comum, e às vezes com aparência de ameias (amias de castelo). A largura aparente das protuberâncias em forma de torre pode ser menor ou maior que 1° quando observada em um ângulo superior a 30° acima do horizonte; distinto de Cirrocumulus castellanus onde a largura é inferior a 1°',
+            description: 'Pequenas torres de gelo que se erguem de uma base comum, parecendo as ameias de um castelo celestial. Indicam instabilidade nas altas camadas da atmosfera.',
             image: 'https://i.postimg.cc/W4Rxjtkz/cirrus-castellanus.jpg'
           },
           {
             name: 'Cirrus Fibratus (Ci fib)',
-            description: 'Filamentos brancos quase retos ou mais ou menos curvados irregularmente, sempre finos e não terminando em ganchos ou tufos. Os filamentos são, em sua maioria, distintos uns dos outros.',
+            description: 'Filamentos brancos e finos, quase retos ou suavemente curvados, que se espalham pelo céu como fios de cabelo de anjo. São a forma mais clássica e distinta das Cirrus.',
             image: 'https://i.postimg.cc/4xHjrpnj/cirrus-fibratus.jpg'
           },
           {
             name: 'Cirrus Floccus (Ci flo)',
-            description: 'Cirrus em forma de tufos pequenos, arredondados, mais ou menos isolados, muitas vezes com trilhas. A largura aparente dos tufos pode ser menor ou maior que 1° quando observados em um ângulo superior a 30° acima do horizonte; distinto de Cirrocumulus castellanus onde a largura é inferior a 1°.',
+            description: 'Tufos de nuvens brancas e sedosas, como flocos de algodão espalhados em grande altitude. Podem ter rastros de cristais de gelo que se parecem com caudas.',
             image: 'https://i.postimg.cc/Zqr2qZ8c/cirrus-floccus.jpg'
           },
           {
             name: 'Cirrus Spissatus (Ci spi)',
-            description: 'Cirrus em manchas, suficientemente densos para parecerem acinzentados quando vistos em direção ao sol; também pode velar o Sol, obscurecer o seu contorno ou mesmo ocultá-lo. Cirrus spissatus geralmente se origina da parte superior de um Cumulonimbus.',
+            description: 'As mais densas das nuvens Cirrus, formando manchas cinzentas que podem até mesmo velar o sol. Frequentemente, são remanescentes da bigorna de uma tempestade.',
             image: 'https://i.postimg.cc/1tsTnTMZ/cirrus-spissatus.jpg'
           },
           {
             name: 'Cirrus Uncinus (Ci unc)',
-            description: 'Cirrus sem partes cinzentas, muitas vezes em forma de vírgula, terminando no topo em gancho, ou em tufo, cuja parte superior não tem forma de protuberância.',
+            description: 'Conhecidas como "rabo de cavalo", são filamentos de gelo em forma de vírgula ou gancho, desenhando curvas elegantes no céu. Indicam ventos fortes em altitude.',
             image: 'https://i.postimg.cc/kXBHbWND/cirrus-uncinus.jpg'
           },
         ],
@@ -179,32 +180,32 @@ export const content = {
         types: [
            {
             name: 'Stratus (St)',
-            description: 'Camada de nuvens geralmente cinzenta com base bastante uniforme, podendo originar garoa, neve ou grãos de neve. Quando o Sol é visível através da nuvem, o seu contorno é claramente discernível. Stratus não produz fenômenos de halo, exceto, possivelmente, em temperaturas muito baixas. Às vezes, Stratus aparece na forma de manchas irregulares.',
+            description: 'Uma camada de nuvem baixa, cinzenta e uniforme, como um nevoeiro que não toca o chão. Pode produzir uma garoa fina ou neve leve, criando um dia melancólico.',
             image: 'https://i.postimg.cc/9MLx4frG/stratus-fractus.jpg'
           },
           {
             name: 'Stratus Fractus (St fra)',
-            description: 'Stratus ocorrendo na forma de fragmentos irregulares e irregulares, cujos contornos mudam continuamente e muitas vezes rapidamente.',
+            description: 'Fragmentos irregulares e rasgados de nuvens Stratus que se movem rapidamente com o vento. Parecem pedaços de neblina se desfazendo no céu.',
             image: 'https://i.postimg.cc/9MLx4frG/stratus-fractus.jpg'
           },
           {
             name: 'Stratus Nebulosus (St neb)',
-            description: 'Camada nebulosa, cinzenta e bastante uniforme de Stratus. Esta é a espécie mais comum.',
+            description: 'A forma mais comum de Stratus, apresentando-se como um véu cinzento e sem feições que cobre o céu, trazendo uma sensação de quietude e umidade.',
             image: 'https://i.postimg.cc/43b2gPG2/stratus-nebulosus.jpg'
           },
           {
             name: 'Stratus Opacus (St op)',
-            description: 'Remendo, folha ou camada de Stratus, cuja maior parte é tão opaca que mascara completamente o Sol ou a Lua. Esta é a variedade mais comum.',
+            description: 'Uma camada de Stratus tão densa e espessa que o sol ou a lua ficam completamente escondidos, criando um ambiente sombrio e fechado.',
             image: 'https://i.postimg.cc/y6rQskqK/stratus-opacus.jpg'
           },
           {
             name: 'Stratus Translucidus (St tr)',
-            description: 'Remendo, folha ou camada de Stratus, cuja maior parte é suficientemente translúcida para revelar o contorno do Sol ou da Lua.',
+            description: 'Uma camada mais fina de Stratus que permite que o contorno do sol ou da lua seja visível, como se olhássemos através de um vidro fosco.',
             image: 'https://i.postimg.cc/BbyMgw5b/stratus-translucidus.jpg'
           },
           {
             name: 'Stratus Undulatus (St un)',
-            description: 'Stratus que exibem padrões ondulados ou estriados. Esta variedade não ocorre com muita frequência.',
+            description: 'Uma camada de nuvens Stratus com uma base ondulada, criando um padrão de ondas suaves no céu cinzento. É uma variedade menos comum.',
             image: 'https://i.postimg.cc/sDQnXsyh/stratus-undulatus.jpg'
           },
         ],
@@ -214,27 +215,27 @@ export const content = {
         types: [
           {
             name: 'Stratocumulus (Sc)',
-            description: 'Cinzento ou esbranquiçado, ou simultaneamente cinzento e esbranquiçado, mancha, lençol ou camada de nuvem quase sempre com partes escuras, composta por tesselações, massas arredondadas, rolos, etc., não fibrosas (excepto virga) e que podem ou não podem ser mesclados; a maioria dos pequenos elementos dispostos regularmente tem uma largura aparente superior a 5°.',
+            description: 'Nuvens baixas em formato de rolos ou massas arredondadas, com partes claras e escuras. Formam um mosaico no céu, indicando tempo geralmente estável.',
             image: 'https://i.postimg.cc/KcHzk3CY/stratocumulus.jpg'
           },
           {
             name: 'Stratocumulus Stratiformis (Sc str)',
-            description: 'Stratocumulus que cobrem o céu em camadas uniformes e contínuas. Os elementos são mais ou menos achatados. Esta espécie é a mais comum.',
+            description: 'A forma mais comum de Stratocumulus, que se estende pelo céu como um lençol de elementos achatados e agrupados, criando uma cobertura quase contínua.',
             image: 'https://i.postimg.cc/wTRBhTdQ/stratocumulus-stratiformis.jpg'
           },
           {
             name: 'Stratocumulus Castellanus (Sc cas)',
-            description: 'Stratocumulus com protuberâncias verticais semelhantes a torres ou castelos.',
+            description: 'Stratocumulus que desenvolvem pequenas torres ou "castelos" em suas partes superiores, um sinal de instabilidade atmosférica que pode levar a chuvas.',
             image: 'https://i.postimg.cc/FFwvXMYP/stratocumulus-castellanus.jpg'
           },
           {
             name: 'Stratocumulus Lenticularis (Sc len)',
-            description: 'Uma mancha de Stratocumulus, em forma de lente ou amêndoa, muitas vezes muito alongada e geralmente com contornos bem definidos. A mancha é composta por pequenos elementos (uma largura aparente superior a 5° quando observada em um ângulo superior a 30° acima do horizonte), agrupados estreitamente, ou consiste em uma unidade mais ou menos lisa e geralmente escura. A irização é possível. Esta espécie de Stratocumulus é bastante rara.',
+            description: 'Raras e fascinantes, essas nuvens têm formato de lente ou amêndoa e são formadas por ventos que sopram sobre montanhas. Parecem discos voadores estacionados no céu.',
             image: 'https://i.postimg.cc/CMR0thxB/stratocumulus-lenticularis.jpg'
           },
           {
             name: 'Stratocumulus Volutus (Sc vol)',
-            description: 'Uma massa de nuvem longa, horizontal, destacada e em forma de tubo, muitas vezes parecendo rolar lentamente em torno de um eixo horizontal. Eles geralmente ocorrem de forma singular, mas ocasionalmente são observados em linhas sucessivas de nuvens. Esta espécie de Stratocumulus é rara.',
+            description: 'Uma nuvem longa e horizontal em forma de tubo, que parece rolar lentamente sobre si mesma. Um fenômeno raro e impressionante, muitas vezes precursor de frentes frias.',
             image: 'https://i.postimg.cc/XqRQ1c78/stratocumulus-volutus.jpg'
           },
         ],
@@ -244,37 +245,37 @@ export const content = {
         types: [
           {
             name: 'Altocumulus (Ac)',
-            description: 'Mancha, folha ou camada de nuvem branca ou cinzenta, ou branca e cinzenta, geralmente com sombreamento, composta por lâminas, massas arredondadas, rolos, etc., por vezes parcialmente fibrosas ou difusas e que podem ou não estar fundidas; a maioria dos pequenos elementos dispostos regularmente geralmente têm uma largura aparente entre 1° e 5°.',
+            description: 'Nuvens de altitude média, brancas ou cinzentas, que se parecem com um campo de flocos de algodão ou um "céu de carneirinho". Indicam instabilidade e podem preceder tempestades.',
             image: 'https://i.postimg.cc/Wz9QPnGc/altocumulus.jpg'
           },
           {
             name: 'Altocumulus Castellanus (Ac cas)',
-            description: 'Torres cumuliformes elevando-se verticalmente a partir de elementos de nuvem conectados por uma base horizontal comum. As torres: Parecem estar dispostos em linhas, Dê à nuvem uma aparência de ameias (ameias de castelo), Às vezes são mais altos do que largos, São especialmente evidentes quando a nuvem é vista de lado. Altocumulus castellanus é um indicador de instabilidade nesse nível; quando adquire extensão vertical considerável, é classificado como: Cumulus congestus altocumulogenitus, se brotar fortemente ou for de grande extensão vertical, Cumulonimbus altocumulogenitus, se parte de sua porção superior for lisa, fibrosa ou estriada, ou se a nuvem produzir raios, trovões ou chuvas de granizo.',
+            description: 'Torres verticais que brotam de uma base comum, semelhantes a castelos flutuantes. São um forte indicador de instabilidade e da provável formação de tempestades.',
             image: 'https://i.postimg.cc/653kfkKW/altocumulus-castellanus.jpg'
           },
           {
             name: 'Altocumulus Floccus (Ac flo)',
-            description: 'Pequenos tufos de aspecto cumuliforme; as partes inferiores dos tufos são geralmente irregulares e muitas vezes acompanhadas por trilhas fibrosas (cristal de gelo virga). Altocumulus floccus é uma indicação de instabilidade nesse nível. Altocumulus floccus às vezes se forma como resultado da dissipação da base do Altocumulus castellanus.',
+            description: 'Pequenos tufos de nuvens com aparência de algodão, muitas vezes acompanhados de rastros de cristais de gelo. Sinalizam instabilidade e turbulência em altitudes médias.',
             image: 'https://i.postimg.cc/hv4Hww70/altocumulus-floccus.jpg'
           },
           {
             name: 'Altocumulus Lenticularis (Ac len)',
-            description: 'Uma mancha em forma de lente ou amêndoa, muitas vezes muito alongada e geralmente com contornos bem definidos. O patch pode ser composto por pequenos elementos, agrupados; ou uma unidade geralmente lisa com matizes pronunciados.',
+            description: 'Nuvens em forma de lente ou disco, lisas e bem definidas, que se formam sobre montanhas. São frequentemente confundidas com OVNIs por sua aparência surreal.',
             image: 'https://i.postimg.cc/bJ97m8dJ/altocumulus-lenticularis.jpg'
           },
           {
             name: 'Altocumulus Stratiformis (Ac str)',
-            description: 'Uma extensa folha ou camada de elementos separados ou mesclados. Esta é de longe a espécie que ocorre com mais frequência.',
+            description: 'A forma mais comum de Altocumulus, que se estende pelo céu como um lençol de elementos mesclados ou separados, criando um belo padrão texturizado.',
             image: 'https://i.postimg.cc/G3q0YcZg/altocumulus-stratiformis.jpg'
           },
           {
             name: 'Altocumulus Translucidus',
-            description: 'Altocumulus que são finos o suficiente para permitir a passagem da luz solar.',
+            description: 'Uma camada de Altocumulus fina o suficiente para que o sol ou a lua brilhem através dela, criando efeitos de luz difusa e halos coloridos.',
             image: 'https://i.postimg.cc/QxyR4fNp/altocumulus-translucidus.jpg'
           },
           {
             name: 'Altocumulus Volutus (Ac vol)',
-            description: 'Uma massa de nuvem longa, horizontal, destacada e em forma de tubo, muitas vezes parecendo rolar lentamente em torno de um eixo horizontal. Geralmente ocorre como uma linha única e raramente se estende de horizonte a horizonte. Esta espécie de Altocumulus é rara.',
+            description: 'Uma nuvem cilíndrica e horizontal que rola lentamente no céu. É um fenômeno raro e impressionante, muitas vezes solitário e de grande beleza.',
             image: 'https://i.postimg.cc/pTvNQyW4/altocumulus-volutus.jpg'
           },
         ],
@@ -284,17 +285,17 @@ export const content = {
         types: [
           {
             name: 'Cumulonimbus (Cb)',
-            description: 'Nuvem pesada e densa, com considerável extensão vertical, em forma de montanha ou de enormes torres. Pelo menos parte de sua porção superior é geralmente lisa, ou fibrosa ou estriada, e quase sempre achatada; esta parte geralmente se espalha na forma de uma bigorna ou de uma vasta pluma. Sob a base desta nuvem, que é frequentemente muito escura, existem frequentemente nuvens baixas e irregulares, fundidas com ela ou não, e precipitação por vezes sob a forma de virga.',
+            description: 'As "rainhas das nuvens", são imponentes e densas, crescendo verticalmente como montanhas ou torres. Produzem tempestades com raios, trovões, granizo e chuvas fortes.',
             image: 'https://i.postimg.cc/Bbwwzv3q/cumulonimbus.jpg'
           },
           {
             name: 'Cumulonimbus Calvus (Cb cal)',
-            description: 'Cumulonimbus onde os brotos das partes superiores são indistintos e achatados e apresentam aspecto de massa esbranquiçada sem contornos nítidos. Nenhuma parte fibrosa ou estriada é visível. Cumulonimbus calvus geralmente produz precipitação; quando chega ao solo, é em forma de chuva.',
+            description: 'Um Cumulonimbus em estágio inicial, com topo liso e arredondado, como uma "cabeça calva". Ainda não desenvolveu a bigorna de gelo, mas já pode produzir chuva.',
             image: 'https://i.postimg.cc/HnLh3yfZ/cumulonimbus-calvus.jpg'
           },
           {
             name: 'Cumulonimbus Capillatus (Cb cap)',
-            description: 'Cumulonimbus cuja porção superior apresenta partes cirriformes de estrutura claramente fibrosa ou estriada, frequentemente em forma de bigorna (Cumulonimbus capillatus incus), de pluma ou de vasta massa desordenada de pêlos. Em massas de ar muito frias, a estrutura fibrosa muitas vezes estende-se virtualmente por toda a nuvem. Cumulonimbus capillatus é geralmente acompanhado de aguaceiro ou trovoada, muitas vezes com rajadas de vento e às vezes com granizo; freqüentemente produz virga muito distinto.',
+            description: 'O estágio maduro do Cumulonimbus, com um topo fibroso e estriado em forma de bigorna (incus), composto de cristais de gelo. É a clássica nuvem de tempestade.',
             image: 'https://i.postimg.cc/c1DjCFnV/cumulonimbus-capillatus.jpg'
           },
         ]
@@ -304,7 +305,7 @@ export const content = {
         types: [
             {
               name: 'Nimbostratus (Ns)',
-              description: 'Camada de nuvens cinzentas, muitas vezes escuras, cuja aparência se torna difusa pela queda mais ou menos contínua de chuva ou neve, que, na maioria dos casos, atinge o solo. É espesso o suficiente para bloquear o sol. Nuvens baixas e irregulares ocorrem frequentemente abaixo da camada, com as quais podem ou não se fundir.',
+              description: 'Uma camada de nuvem espessa, escura e sem forma, que cobre o céu e traz chuva ou neve contínua e moderada. É a nuvem típica de um dia chuvoso e cinzento.',
               image: 'https://i.postimg.cc/prfm4CZc/Nimbostratus.jpg'
             },
         ]
@@ -314,17 +315,17 @@ export const content = {
         types: [
             {
               name: 'Cirrostratus (Cs)',
-              description: 'Véu de nuvem transparente, esbranquiçado, de aspecto fibroso (semelhante a cabelo) ou liso, cobrindo total ou parcialmente o céu, muitas vezes produzindo fenômenos de halo.',
+              description: 'Um véu de nuvem fino e esbranquiçado que cobre o céu, composto por cristais de gelo. Famosa por criar halos ao redor do sol ou da lua, anunciando a chegada de chuva.',
               image: 'https://i.postimg.cc/m25tXQ3X/Cirrostratus.jpg'
             },
             {
               name: 'Cirrostratus duplicatus (Cs du)',
-              description: 'Cirrostratus dispostos em folhas ou camadas sobrepostas, em níveis ligeiramente diferentes, às vezes parcialmente mesclados.',
+              description: 'Múltiplas camadas de Cirrostratus em diferentes altitudes, que podem se sobrepor e criar uma textura dupla e complexa no céu de alta altitude.',
               image: 'https://i.postimg.cc/CLw72wv5/Cirrostratus-duplicatus.jpg'
             },
             {
               name: 'Cirrostratus undulatus (Cs un)',
-              description: 'Cirrostratus mostrando ondulações.',
+              description: 'Cirrostratus com um padrão de ondas suaves, como ondulações na superfície de um lago celestial. Indicam instabilidade e movimento de ar nas alturas.',
               image: 'https://i.postimg.cc/C5sNK2Kw/Cirrostratus-undulatus.jpg'
             },
         ]
@@ -334,37 +335,37 @@ export const content = {
         types: [
             {
               name: 'Cirrocumulus (Cc)',
-              description: 'Mancha fina, branca, folha ou camada de nuvem sem sombreamento, composta por elementos muito pequenos em forma de grãos, ondulações, etc., mesclados ou separados, e dispostos mais ou menos regularmente; a maioria dos elementos tem uma largura aparente inferior a 1°.',
+              description: 'Nuvens altas formadas por pequenos grânulos brancos de gelo, dispostos em um padrão ondulado que lembra escamas de peixe. Conhecidas como "céu de sardinha".',
               image: 'https://i.postimg.cc/Lhdp9JDx/Cirrocumulus-undulatus.jpg'
             },
             {
               name: 'Cirrocumulus lacunosus (Cc la)',
-              description: 'Cirrocumulus em mancha, folha ou camada, apresentando pequenos orifícios redondos distribuídos mais ou menos regularmente, muitos deles com bordas franjadas. Elementos de nuvem e espaços claros são frequentemente organizados como uma rede ou um favo de mel.',
+              description: 'Uma camada de Cirrocumulus com buracos redondos e bordas desfiadas, criando um padrão que se assemelha a uma rede ou um favo de mel no céu.',
               image: 'https://i.postimg.cc/Qtts0GVJ/Cirrocumulus-lacunosus.jpg'
             },
             {
               name: 'Cirrocumulus undulatus (Cc un)',
-              description: 'Cirrocumulus mostrando um ou dois sistemas de ondulações.',
+              description: 'Uma ou mais camadas de Cirrocumulus organizadas em um padrão de ondas, criando uma textura ondulada e delicada em grandes altitudes.',
               image: 'https://i.postimg.cc/Lhdp9JDx/Cirrocumulus-undulatus.jpg'
             },
             {
               name: 'Cirrocumulus stratiformis (Cc str)',
-              description: 'Cirrocumulo em forma de folha ou camada relativamente extensa, às vezes apresentando rupturas.',
+              description: 'Uma camada extensa e fina de Cirrocumulus que pode cobrir uma grande área do céu, às vezes com pequenas quebras que revelam o azul por trás.',
               image: 'https://i.postimg.cc/DfRJJ5YM/Cirrocumulus-stratiformis.jpg'
             },
             {
               name: 'Cirrocumulus lenticularis (Cc len)',
-              description: 'Manchas de Cirrocumulus em formato de lente ou amêndoa; muitas vezes muito alongado e geralmente com contornos bem definidos. As manchas são mais ou menos isoladas, em sua maioria lisas e totalmente brancas. A irisação é às vezes observada nessas nuvens.',
+              description: 'Nuvens em forma de lente, lisas e isoladas, que se formam em altas altitudes. Sua aparência polida e definida pode criar efeitos de irisação colorida.',
               image: 'https://i.postimg.cc/zDyHG4ph/Cirrocumulus-lenticularis.jpg'
             },
             {
               name: 'Cirrocumulus castellanus (Cc cas)',
-              description: 'Cirrocúmulos onde alguns elementos se desenvolvem verticalmente em forma de pequenos torreões, elevando-se a partir de uma base horizontal comum. A largura aparente das torres é sempre inferior a 1°, quando observadas em um ângulo superior a 30° acima do horizonte. Castellanus se desenvolve devido à instabilidade nesse nível.',
+              description: 'Pequenas torres de gelo que se erguem de uma base comum, indicando instabilidade nas camadas mais altas da atmosfera. São precursoras de mudanças no tempo.',
               image: 'https://i.postimg.cc/PJvHnWWL/Cirrocumulus-castellanus.jpg'
             },
             {
               name: 'Cirrocumulus floccus (Cc flo)',
-              description: 'Tufos cumuliformes muito pequenos, cujas partes inferiores são mais ou menos irregulares. A largura aparente de cada tufo é sempre inferior a 1°, quando observado em um ângulo superior a 30° acima do horizonte. Floccus se desenvolve devido à instabilidade nesse nível. Cirrocumulus floccus às vezes evolui de Cirrocumulus castellanus, tendo a base deste último se dissipado.',
+              description: 'Pequenos tufos de nuvens brancas de alta altitude, com aparência de flocos de algodão e bases irregulares. Indicam instabilidade atmosférica.',
               image: 'https://i.postimg.cc/ZRMmQ7dt/Cirrocumulus-floccus.jpg'
             },
         ]
@@ -374,32 +375,32 @@ export const content = {
         types: [
             {
               name: 'Altostratus (As)',
-              description: 'Folha ou camada de nuvens acinzentadas ou azuladas de aparência estriada, fibrosa ou uniforme, cobrindo total ou parcialmente o céu, e com partes finas o suficiente para revelar o Sol pelo menos vagamente, como através de vidro fosco. Altostratus não apresenta fenômenos de halo.',
+              description: 'Uma camada cinzenta ou azulada que cobre o céu em altitudes médias. O sol pode ser visto através dela como se estivesse atrás de um vidro fosco. Geralmente, precede chuva.',
               image: 'https://i.postimg.cc/ZntsL9Yt/Altostratus.jpg'
             },
             {
               name: 'Altostratus translucidus (As tr)',
-              description: 'Altostratus, cuja maior parte é suficientemente translúcida para revelar a posição do Sol ou da Lua.',
+              description: 'Uma camada de Altostratus fina o suficiente para revelar a posição do sol ou da lua, criando uma luz difusa e pálida no céu.',
               image: 'https://i.postimg.cc/1tTs4WfV/Altostratus-translucidus.jpg'
             },
             {
               name: 'Altostratus duplicatus (As du)',
-              description: 'Altostratus composto por duas ou mais camadas sobrepostas, em níveis ligeiramente diferentes, às vezes parcialmente fundidas. Esta variedade raramente é vista em Altostratus.',
+              description: 'Duas ou mais camadas de Altostratus sobrepostas em diferentes níveis, criando uma profundidade e textura complexa no céu de altitude média.',
               image: 'https://i.postimg.cc/vmhdqfVH/Altostratus-duplicatus.jpg'
             },
             {
               name: 'Altostratus undulatus (As un)',
-              description: 'Altostratus mostrando ondulações.',
+              description: 'Uma camada de Altostratus com um padrão de ondas suaves, indicando movimento e cisalhamento do vento em altitudes médias.',
               image: 'https://i.postimg.cc/xTj3VG4p/Altostratus-undulatus.jpg'
             },
             {
               name: 'Altostratus opacus (As op)',
-              description: 'Altostratus, cuja maior parte é suficientemente opaca para mascarar completamente o Sol ou a Lua.',
+              description: 'Uma camada de Altostratus tão espessa e densa que o sol ou a lua são completamente obscurecidos, tornando o dia mais escuro e cinzento.',
               image: 'https://i.postimg.cc/Hs63r7Cv/Altostratus-opacus.jpg'
             },
             {
               name: 'Altostratus radiatus (As ra)',
-              description: 'Altostratus mostrando largas faixas paralelas que parecem convergir para um ponto ou para dois pontos opostos do horizonte. Esta variedade raramente é vista em Altostratus.',
+              description: 'Faixas paralelas de Altostratus que parecem irradiar de um ponto no horizonte, criando um efeito de perspectiva impressionante no céu.',
               image: 'https://i.postimg.cc/1zm9dnkX/Altostratus-radiatus.jpg'
             },
         ]
@@ -409,32 +410,32 @@ export const content = {
         types: [
             {
               name: 'Cumulus (Cu)',
-              description: 'Nuvens destacadas, geralmente densas e de contornos nítidos, desenvolvendo-se verticalmente em forma de montes, cúpulas ou torres ascendentes, cuja parte superior saliente muitas vezes se assemelha a uma couve-flor. As partes iluminadas pelo sol dessas nuvens são em sua maioria de um branco brilhante; sua base é relativamente escura e quase horizontal. Às vezes, Cumulus é irregular.',
+              description: 'As nuvens do "bom tempo", são brancas, fofas e isoladas, com bases retas e topos arredondados. Parecem flocos de algodão flutuando em um céu azul.',
               image: 'https://i.postimg.cc/3R1qgBb0/cumulus.jpg'
             },
             {
               name: 'Cumulus Congestus (Cu con)',
-              description: 'Cúmulos fortemente brotados, com contornos geralmente nítidos e muitas vezes com grande extensão vertical. A parte superior saliente do Cumulus congestus frequentemente se assemelha a uma couve-flor. Cumulus congestus pode produzir precipitação na forma de chuva, neve ou pellets de neve. Nos trópicos, muitas vezes liberam chuvas abundantes na forma de aguaceiros.',
+              description: 'Cumulus que crescem verticalmente, parecendo couve-flor. São um estágio intermediário para uma nuvem de tempestade e podem produzir pancadas de chuva.',
               image: 'https://i.postimg.cc/NjXPNYzc/cumulus-congestus.jpg'
             },
             {
               name: 'Cumulus Fractus (Cu fra)',
-              description: 'Cúmulos pequenos com bordas muito irregulares e com contornos em constante mudança, muitas vezes rápidas.',
+              description: 'Pedaços rasgados e desfiados de nuvens Cumulus que se movem com o vento. Muitas vezes aparecem durante a formação ou dissipação de nuvens maiores.',
               image: 'https://i.postimg.cc/TYF4qhQ0/cumulus-fractus.jpg'
             },
             {
               name: 'Cumulus Humilis (Cu hum)',
-              description: 'Cúmulos caracterizados por apenas uma pequena extensão vertical e geralmente parecendo achatados. Nuvens Cumulus humilis nunca produzem precipitação.',
+              description: 'A menor das nuvens Cumulus, com aparência achatada e pequena extensão vertical. São as nuvens de "bom tempo" por excelência e não produzem chuva.',
               image: 'https://i.postimg.cc/HLCvRKq7/cumulus-humilis.jpg'
             },
             {
               name: 'Cumulus Mediocris (Cu med)',
-              description: 'Cúmulus de extensão vertical moderada, com pequenas protuberâncias e brotações no topo. Cumulus mediocris geralmente não produz precipitação.',
+              description: 'Um meio-termo entre as Humilis e as Congestus, com desenvolvimento vertical moderado. Geralmente não produzem chuva, mas indicam um aumento da umidade.',
               image: 'https://i.postimg.cc/5047NzN4/cumulus-mediocris.jpg'
             },
             {
               name: 'Cumulus Radiatus (Cu ra)',
-              description: 'Cúmulus dispostos em linhas quase paralelas à direção do vento (ruas nubladas) e geralmente da espécie mediocris. Devido à perspectiva, essas linhas parecem convergir para um ponto ou para pontos opostos do horizonte.',
+              description: 'Cumulus organizadas em fileiras paralelas, conhecidas como "ruas de nuvens". Alinham-se com a direção do vento, criando longas avenidas no céu.',
               image: 'https://i.postimg.cc/4ynWpT9j/cumulus-radiatus.jpg'
             },
         ]
@@ -531,3 +532,5 @@ export const content = {
     ],
   },
 };
+
+    
