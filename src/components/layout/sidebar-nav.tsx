@@ -1,13 +1,12 @@
 "use client";
 
 import {
-  Sidebar,
   SidebarContent,
+  SidebarFooter,
   SidebarHeader,
   SidebarMenu,
   SidebarMenuItem,
   SidebarMenuButton,
-  SidebarFooter,
 } from "@/components/ui/sidebar";
 import { footerNavItems, navItems } from "@/config/nav";
 import { usePathname } from "next/navigation";
@@ -32,13 +31,16 @@ export function SidebarNav() {
         <SidebarMenu>
           {navItems.map((item) => (
             <SidebarMenuItem key={item.href}>
-              <Link href={item.href} legacyBehavior passHref>
+              <Link href={item.href} passHref>
                 <SidebarMenuButton
+                  asChild
                   isActive={pathname === item.href}
                   tooltip={item.title}
                 >
-                  <item.icon />
-                  <span>{item.title}</span>
+                  <>
+                    <item.icon />
+                    <span>{item.title}</span>
+                  </>
                 </SidebarMenuButton>
               </Link>
             </SidebarMenuItem>
