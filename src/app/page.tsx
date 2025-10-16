@@ -12,7 +12,7 @@ export default function Home() {
   const features = navItems.filter((item) => item.href !== "/");
 
   return (
-    <div className="space-y-8 animate-fade-in">
+    <div className="w-full max-w-7xl mx-auto space-y-8 animate-fade-in">
       <div className="space-y-2">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl font-headline text-foreground">
           Bem-vindo ao Explorando o Clima!
@@ -25,15 +25,15 @@ export default function Home() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-6">
         {features.map((item) => (
           <Link href={item.href} key={item.title} className="group">
-            <Card className="h-full transform transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:border-primary/50">
+            <Card className="h-full transform transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:border-primary/50 flex flex-col">
               <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                 <CardTitle className="text-base font-medium">
                   {item.title}
                 </CardTitle>
                 <item.icon className="h-5 w-5 text-muted-foreground" />
               </CardHeader>
-              <CardContent>
-                <p className="text-sm text-muted-foreground">
+              <CardContent className="flex flex-col flex-grow">
+                <p className="text-sm text-muted-foreground flex-grow">
                   {item.description}
                 </p>
                 <div className="mt-4 flex items-center text-sm font-semibold text-primary opacity-0 transition-opacity duration-300 group-hover:opacity-100">

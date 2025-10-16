@@ -27,7 +27,7 @@ import { getWeatherIcon, formatDay, formatFullDate, getWeatherDescription } from
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 
 export default function PrevisaoDoClimaPage() {
-  const [city, setCity] = useState('');
+  const [city, setCity] = useState('Goiânia');
   const [searchCity, setSearchCity] = useState('Goiânia');
   const [weatherData, setWeatherData] = useState<WeatherOutput | null>(null);
   const [loading, setLoading] = useState(true);
@@ -36,7 +36,7 @@ export default function PrevisaoDoClimaPage() {
   const fetchWeather = async (cityToFetch: string) => {
     setLoading(true);
     setError(null);
-    setSearchCity(cityToFetch); // Update input field
+    setSearchCity(cityToFetch); 
     try {
       const data = await getWeatherData({ city: cityToFetch });
       if (data) {
@@ -55,7 +55,8 @@ export default function PrevisaoDoClimaPage() {
   };
 
   useEffect(() => {
-    fetchWeather('Goiânia');
+    fetchWeather(city);
+     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const handleSearch = (e: React.FormEvent) => {
