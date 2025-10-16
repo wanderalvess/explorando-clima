@@ -8,7 +8,6 @@ import {
   Cloud,
   CloudSun,
   CalendarDays,
-  Sun,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -47,7 +46,7 @@ export const navItems: NavItem[] = [
     title: 'Fenômenos Climáticos',
     href: '/fenomenos-climaticos',
     icon: Wind,
-    description: 'Descrições de diferentes fenômenos climáticos atípicos.',
+    description: 'Descrições de diferentes fenômenos climáticos.',
   },
   {
     title: 'Sobre as Nuvens',
@@ -83,5 +82,3 @@ export const footerNavItems: { title: string; href: string }[] = [
     href: '/politica-de-privacidade',
   },
 ];
-
-    

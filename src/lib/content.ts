@@ -86,8 +86,8 @@ export const content = {
     ],
   },
   'fenomenos-climaticos': {
-    title: 'Fenômenos Climáticos Fora do Padrão',
-    description: 'Explore alguns dos mais conhecidos e impactantes fenômenos climáticos que ocorrem em nosso planeta, muitas vezes de forma atípica.',
+    title: 'Fenômenos Climáticos',
+    description: 'Explore alguns dos mais conhecidos e impactantes fenômenos climáticos que ocorrem em nosso planeta.',
     items: [
       {
         name: 'El Niño',
@@ -224,7 +224,7 @@ export const content = {
       'Wanderson Alves Santos',
       '**Orientadora:**',
       'Profa. Dra. Juliana Ramalho Barros',
-    ],
+    ].join('\n\n'),
   },
   'termos-de-uso': {
     title: 'Termos de Uso',
@@ -300,5 +300,3 @@ export const content = {
     ],
   },
 };
-
-    
