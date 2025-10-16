@@ -226,7 +226,7 @@ export const content = {
       'Wanderson Alves Santos',
       '',
       '**Orientadora:**',
-      '{orientadora_name_here}'
+      'Profa. Dra. Juliana Ramalho Barros'
     ].join('\n\n')
   },
   'termos-de-uso': {
