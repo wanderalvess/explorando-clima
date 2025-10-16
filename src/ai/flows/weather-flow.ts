@@ -2,6 +2,7 @@
 import { ai } from '@/ai/genkit';
 import { z } from 'zod';
 import { parseStringPromise } from 'xml2js';
+import { Buffer } from 'buffer';
 
 const WeatherInputSchema = z.object({
   city: z.string().describe('O nome da cidade para buscar a previsão do tempo.'),
@@ -38,7 +39,7 @@ const weatherFlow = ai.defineFlow(
   },
   async ({ city }) => {
     try {
-      // Normalize city name: remove accents, keep spaces
+      // Normalize city name: remove accents
       const normalizedCity = city
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '');
@@ -52,7 +53,9 @@ const weatherFlow = ai.defineFlow(
         console.error('Error fetching city list:', citySearchResponse.statusText);
         return null;
       }
-      const citySearchXml = await citySearchResponse.text();
+      
+      const citySearchXmlBuffer = await citySearchResponse.arrayBuffer();
+      const citySearchXml = Buffer.from(citySearchXmlBuffer).toString('latin1');
       
       if (!citySearchXml || citySearchXml.trim() === '') {
         console.error('Empty response from city list API for:', city);
@@ -83,7 +86,9 @@ const weatherFlow = ai.defineFlow(
         console.error('Error fetching forecast:', forecastResponse.statusText);
         return null;
       }
-      const forecastXml = await forecastResponse.text();
+      const forecastXmlBuffer = await forecastResponse.arrayBuffer();
+      const forecastXml = Buffer.from(forecastXmlBuffer).toString('latin1');
+
       const forecastResult = await parseStringPromise(forecastXml, {
         explicitArray: false,
         ignoreAttrs: true,
