@@ -26,9 +26,9 @@ export const navItems: NavItem[] = [
     description: 'Navegue pelas principais seções do aplicativo.',
   },
   {
-    title: 'Pesquisar Cidade',
-    href: '/pesquisar-cidade',
-    icon: Search,
+    title: 'Previsão do Clima',
+    href: '/previsao-do-clima',
+    icon: CalendarDays,
     description: 'Pesquise e veja a previsão do tempo para sua cidade.',
   },
   {
@@ -66,12 +66,6 @@ export const navItems: NavItem[] = [
     href: '/tipos-de-nuvens',
     icon: CloudSun,
     description: 'Descrições dos diferentes tipos de nuvens.',
-  },
-  {
-    title: 'Previsão do Clima',
-    href: '/previsao-do-clima',
-    icon: CalendarDays,
-    description: 'Exibição de dados de previsão do tempo.',
   },
 ];
 

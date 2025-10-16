@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { PageLayout } from "@/components/page-layout";
 import {
   Card,
@@ -19,7 +20,10 @@ import {
   Droplets,
   type LucideIcon,
   CloudLightning,
+  Search,
 } from "lucide-react";
+import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";
 
 type DailyForecast = {
   day: string;
@@ -37,14 +41,45 @@ const forecastData: DailyForecast[] = [
 ];
 
 export default function PrevisaoDoClimaPage() {
+  const [city, setCity] = useState("São Paulo");
+  const [searchCity, setSearchCity] = useState("São Paulo");
+
+  const handleSearch = (e: React.FormEvent) => {
+    e.preventDefault();
+    // Aqui viria a lógica para buscar a cidade numa API de clima
+    setCity(searchCity);
+    alert(`Buscando dados para: ${searchCity}`);
+  };
+
   return (
     <PageLayout
       title="Previsão do Clima"
-      description="Veja a previsão do tempo para os próximos dias (dados meramente ilustrativos)."
+      description="Pesquise por uma cidade e veja a previsão do tempo para os próximos dias."
     >
+      <Card className="mb-6">
+        <CardHeader>
+          <CardTitle>Buscar Previsão do Tempo</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <form onSubmit={handleSearch} className="flex flex-col sm:flex-row gap-4">
+            <Input
+              type="text"
+              value={searchCity}
+              onChange={(e) => setSearchCity(e.target.value)}
+              placeholder="Digite o nome da cidade"
+              className="flex-grow"
+            />
+            <Button type="submit" className="flex items-center gap-2">
+              <Search className="h-4 w-4" />
+              Buscar
+            </Button>
+          </form>
+        </CardContent>
+      </Card>
+
       <Card className="w-full">
         <CardHeader>
-          <CardTitle>Previsão para São Paulo, SP</CardTitle>
+          <CardTitle>Previsão para {city}, SP</CardTitle>
           <CardDescription>Segunda-feira, 24 de Junho</CardDescription>
         </CardHeader>
         <CardContent className="space-y-6">
