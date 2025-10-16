@@ -1,0 +1,96 @@
+'use server';
+import { ai } from '@/ai/genkit';
+import { z } from 'zod';
+import { parseStringPromise } from 'xml2js';
+
+const WeatherInputSchema = z.object({
+  city: z.string().describe('O nome da cidade para buscar a previsão do tempo.'),
+});
+export type WeatherInput = z.infer<typeof WeatherInputSchema>;
+
+const DailyForecastSchema = z.object({
+  dia: z.string(),
+  tempo: z.string(),
+  maxima: z.string(),
+  minima: z.string(),
+  iuv: z.string(),
+});
+
+const WeatherOutputSchema = z.object({
+  nome: z.string(),
+  uf: z.string(),
+  atualizacao: z.string(),
+  previsao: z.array(DailyForecastSchema),
+});
+export type WeatherOutput = z.infer<typeof WeatherOutputSchema>;
+
+export async function getWeatherData(
+  input: WeatherInput
+): Promise<WeatherOutput | null> {
+  return weatherFlow(input);
+}
+
+const weatherFlow = ai.defineFlow(
+  {
+    name: 'weatherFlow',
+    inputSchema: WeatherInputSchema,
+    outputSchema: z.nullable(WeatherOutputSchema),
+  },
+  async ({ city }) => {
+    try {
+      // 1. Find city ID
+      const citySearchUrl = `http://servicos.cptec.inpe.br/XML/listaCidades?city=${encodeURIComponent(
+        city
+      )}`;
+      const citySearchResponse = await fetch(citySearchUrl);
+      if (!citySearchResponse.ok) {
+        console.error('Error fetching city list:', citySearchResponse.statusText);
+        return null;
+      }
+      const citySearchXml = await citySearchResponse.text();
+      const citySearchResult = await parseStringPromise(citySearchXml, {
+        explicitArray: false,
+        ignoreAttrs: true,
+      });
+
+      if (
+        !citySearchResult.cidades ||
+        !citySearchResult.cidades.cidade
+      ) {
+        console.error('City not found:', city);
+        return null;
+      }
+      
+      const cityData = Array.isArray(citySearchResult.cidades.cidade) ? citySearchResult.cidades.cidade[0] : citySearchResult.cidades.cidade;
+      const cityId = cityData.id;
+
+
+      // 2. Fetch weather forecast
+      const forecastUrl = `http://servicos.cptec.inpe.br/XML/cidade/${cityId}/previsao.xml`;
+      const forecastResponse = await fetch(forecastUrl);
+      if (!forecastResponse.ok) {
+        console.error('Error fetching forecast:', forecastResponse.statusText);
+        return null;
+      }
+      const forecastXml = await forecastResponse.text();
+      const forecastResult = await parseStringPromise(forecastXml, {
+        explicitArray: false,
+        ignoreAttrs: true,
+      });
+
+      const forecast = forecastResult.cidade;
+
+      return {
+        nome: forecast.nome,
+        uf: forecast.uf,
+        atualizacao: forecast.atualizacao,
+        previsao: Array.isArray(forecast.previsao)
+          ? forecast.previsao
+          : [forecast.previsao],
+      };
+    } catch (error) {
+      console.error('An error occurred in weatherFlow:', error);
+      return null;
+    }
+  }
+);
