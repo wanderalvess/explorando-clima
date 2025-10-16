@@ -212,55 +212,80 @@ export const content = {
   },
   sobre: {
     title: 'Sobre o Aplicativo',
-    description: 'Explorando o Clima foi criado para ser uma ferramenta educacional e informativa sobre meteorologia e climatologia.',
-    text: 'Nossa missão é desmistificar os conceitos relacionados ao tempo e ao clima, tornando o conhecimento científico acessível a todos. Acreditamos que entender os fenômenos que nos cercam é o primeiro passo para uma maior conscientização sobre as questões ambientais e a importância da preservação do nosso planeta.\n\nEste aplicativo foi desenvolvido com tecnologias modernas para oferecer uma experiência de usuário agradável e intuitiva. Explore as diferentes seções para aprender sobre os climas do Brasil, os tipos de nuvens, os fatores que influenciam o clima e muito mais.',
+    description: 'Bem-vindo ao Explorando o Clima!',
+    text: [
+      'Essa plataforma é fruto e parte do meu projeto de trabalho de conclusão de curso e foi cuidadosamente desenvolvido com o objetivo de auxiliar você a entender e identificar uma ampla gama de aspectos climáticos.',
+      'Seja você um estudante, um entusiasta do clima ou um profissional da área, encontrará neste aplicativo uma ferramenta valiosa para aprofundar seu conhecimento sobre os diferentes fenômenos e elementos que compõem o clima.',
+      'Nosso aplicativo oferece uma vasta gama de recursos para enriquecer sua experiência de aprendizagem sobre o clima. Você poderá identificar e estudar diferentes tipos de nuvens com base nas definições do Atlas Internacional de Nuvens, analisar fatores climáticos que influenciam o tempo, acessar previsões meteorológicas de várias cidades, e explorar diversos fenômenos climáticos que ocorrem em todo o mundo. Com estes recursos, visamos proporcionar uma compreensão abrangente e aprofundada do clima.',
+      'Para garantir que sua experiência com nosso aplicativo seja segura e confiável, é fundamental que você leia atentamente nossos termos de uso e políticas de privacidade. Essas informações são importantes para compreender como seus dados serão utilizados e protegidos, além de esclarecer as responsabilidades e direitos tanto dos usuários quanto do desenvolvedor. Assim, você pode desfrutar de todas as funcionalidades do aplicativo com a tranquilidade de saber que sua privacidade está resguardada.',
+      '',
+      '**Projeto de Trabalho de Conclusão de Curso:**',
+      'Curso de Graduação em Geografia – Licenciatura, do Instituto de Estudos Socioambientais da Universidade Federal de Goiás - UFG',
+      '',
+      '**Autor do Trabalho:**',
+      'Wanderson Alves Santos',
+      '',
+      '**Orientadora:**',
+      '{orientadora_name_here}'
+    ].join('\n\n')
   },
   'termos-de-uso': {
     title: 'Termos de Uso',
-    description: 'Ao utilizar o aplicativo "Explorando o Clima", você concorda com os seguintes termos e condições.',
+    description:
+      'Ao utilizar o aplicativo "Explorando o Clima", você concorda com os seguintes termos e condições.',
     sections: [
       {
         title: '1. Uso do Conteúdo',
-        content: 'Todo o conteúdo apresentado neste aplicativo é para fins educacionais e informativos. A reprodução não autorizada do material para fins comerciais é proibida.'
+        content:
+          'Todo o conteúdo apresentado neste aplicativo é para fins educacionais e informativos. A reprodução não autorizada do material para fins comerciais é proibida.',
       },
       {
         title: '2. Isenção de Responsabilidade',
-        content: 'As informações, incluindo dados de previsão do tempo, são fornecidas "como estão" e podem não ser totalmente precisas ou atualizadas. Não nos responsabilizamos por quaisquer decisões tomadas com base nas informações deste aplicativo.'
+        content:
+          'As informações, incluindo dados de previsão do tempo, são fornecidas "como estão" e podem não ser totalmente precisas ou atualizadas. Não nos responsabilizamos por quaisquer decisões tomadas com base nas informações deste aplicativo.',
       },
       {
         title: '3. Conduta do Usuário',
-        content: 'Você concorda em usar o aplicativo de maneira responsável e a não interferir em seu funcionamento ou na experiência de outros usuários.'
+        content:
+          'Você concorda em usar o aplicativo de maneira responsável e a não interferir em seu funcionamento ou na experiência de outros usuários.',
       },
       {
         title: '4. Modificações nos Termos',
-        content: 'Reservamo-nos o direito de modificar estes termos a qualquer momento. As alterações entrarão em vigor imediatamente após a sua publicação no aplicativo.'
-      }
-    ]
+        content:
+          'Reservamo-nos o direito de modificar estes termos a qualquer momento. As alterações entrarão em vigor imediatamente após a sua publicação no aplicativo.',
+      },
+    ],
   },
   'politica-de-privacidade': {
     title: 'Política de Privacidade',
-    description: 'Sua privacidade é importante para nós. Esta política descreve como coletamos, usamos e protegemos suas informações.',
+    description:
+      'Sua privacidade é importante para nós. Esta política descreve como coletamos, usamos e protegemos suas informações.',
     sections: [
       {
         title: '1. Coleta de Informações',
-        content: 'Este aplicativo não coleta informações de identificação pessoal (como nome, e-mail ou localização) dos seus usuários. Podemos coletar dados anônimos de uso para melhorar a funcionalidade e a experiência do aplicativo.'
+        content:
+          'Este aplicativo não coleta informações de identificação pessoal (como nome, e-mail ou localização) dos seus usuários. Podemos coletar dados anônimos de uso para melhorar a funcionalidade e a experiência do aplicativo.',
       },
       {
         title: '2. Uso de Dados',
-        content: 'Os dados anônimos coletados são usados exclusivamente para análise de desempenho, identificação de bugs e planejamento de novas funcionalidades. Esses dados não são compartilhados com terceiros.'
+        content:
+          'Os dados anônimos coletados são usados exclusivamente para análise de desempenho, identificação de bugs e planejamento de novas funcionalidades. Esses dados não são compartilhados com terceiros.',
       },
       {
         title: '3. Cookies e Tecnologias Semelhantes',
-        content: 'O aplicativo não utiliza cookies ou outras tecnologias de rastreamento para coletar informações pessoais.'
+        content:
+          'O aplicativo não utiliza cookies ou outras tecnologias de rastreamento para coletar informações pessoais.',
       },
       {
         title: '4. Segurança',
-        content: 'Empregamos medidas de segurança para proteger os dados anônimos coletados contra acesso não autorizado.'
+        content:
+          'Empregamos medidas de segurança para proteger os dados anônimos coletados contra acesso não autorizado.',
       },
       {
         title: '5. Contato',
-        content: 'Se tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco através dos canais disponibilizados na seção "Sobre".'
-      }
-    ]
+        content:
+          'Se tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco através dos canais disponibilizados na seção "Sobre".',
+      },
+    ],
   },
 };
