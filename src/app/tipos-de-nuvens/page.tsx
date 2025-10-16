@@ -1,17 +1,10 @@
 import { PageLayout } from "@/components/page-layout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Separator } from "@/components/ui/separator";
 import { content } from "@/lib/content";
 import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import type { ImagePlaceholder } from "@/lib/placeholder-images";
 
 export default function TiposDeNuvensPage() {
   const pageContent = content["tipos-de-nuvens"];
-
-  const getImage = (id: string): ImagePlaceholder | undefined => {
-    return PlaceHolderImages.find((img) => img.id === id);
-  };
 
   return (
     <PageLayout title={pageContent.title} description={pageContent.description}>
@@ -23,17 +16,15 @@ export default function TiposDeNuvensPage() {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {family.types.map((type) => {
-                const image = getImage(type.image);
                 return (
                   <Card key={type.name} className="overflow-hidden">
-                    {image && (
-                      <div className="relative h-40 w-full">
+                    {type.image && (
+                      <div className="relative h-48 w-full">
                         <Image
-                          src={image.imageUrl}
-                          alt={image.description}
+                          src={type.image}
+                          alt={`Imagem da nuvem ${type.name}`}
                           fill
                           className="object-cover"
-                          data-ai-hint={image.imageHint}
                         />
                       </div>
                     )}
@@ -41,7 +32,7 @@ export default function TiposDeNuvensPage() {
                       <CardTitle>{type.name}</CardTitle>
                     </CardHeader>
                     <CardContent>
-                      <p className="text-muted-foreground text-sm">
+                      <p className="text-muted-foreground text-sm leading-relaxed">
                         {type.description}
                       </p>
                     </CardContent>
