@@ -47,7 +47,7 @@ export const navItems: NavItem[] = [
     title: 'Fenômenos Climáticos',
     href: '/fenomenos-climaticos',
     icon: Wind,
-    description: 'Descrições de diferentes fenômenos climáticos.',
+    description: 'Descrições de diferentes fenômenos climáticos atípicos.',
   },
   {
     title: 'Sobre as Nuvens',
@@ -83,3 +83,5 @@ export const footerNavItems: { title: string; href: string }[] = [
     href: '/politica-de-privacidade',
   },
 ];
+
+    
