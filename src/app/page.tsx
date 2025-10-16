@@ -14,15 +14,15 @@ export default function Home() {
   return (
     <div className="space-y-8 animate-fade-in">
       <div className="space-y-2">
-        <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline text-foreground">
+        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl font-headline text-foreground">
           Bem-vindo ao Explorando o Clima!
         </h1>
-        <p className="text-lg text-muted-foreground">
+        <p className="text-base sm:text-lg text-muted-foreground max-w-3xl">
           Sua central de conhecimento sobre meteorologia e climatologia.
           Navegue pelas seções abaixo para começar sua jornada de descoberta.
         </p>
       </div>
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-6">
         {features.map((item) => (
           <Link href={item.href} key={item.title} className="group">
             <Card className="h-full transform transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:border-primary/50">

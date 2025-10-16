@@ -9,15 +9,15 @@ interface PageLayoutProps {
 
 export function PageLayout({ title, description, children }: PageLayoutProps) {
   return (
-    <div className="space-y-8 animate-fade-in">
+    <div className="space-y-6 md:space-y-8 animate-fade-in">
       <div className="space-y-2">
-        <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline text-foreground">
+        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl font-headline text-foreground">
           {title}
         </h1>
-        <p className="text-lg text-muted-foreground">{description}</p>
+        <p className="text-base sm:text-lg text-muted-foreground max-w-3xl">{description}</p>
       </div>
       <Separator />
-      <div className="space-y-8">{children}</div>
+      <div className="space-y-6 md:space-y-8">{children}</div>
     </div>
   );
 }

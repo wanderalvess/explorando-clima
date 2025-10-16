@@ -23,19 +23,19 @@ export default function FenomenosClimaticosPage() {
 
   return (
     <PageLayout title={pageContent.title} description={pageContent.description}>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
         {pageContent.items.map((item) => {
           const Icon = iconMap[item.name] || Wind;
           return (
             <Card key={item.name}>
               <CardHeader>
-                <CardTitle className="flex items-center gap-2">
+                <CardTitle className="flex items-center gap-2 text-lg">
                   <Icon className="h-5 w-5 text-primary" />
                   {item.name}
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
                   {item.description}
                 </p>
               </CardContent>

@@ -12,11 +12,9 @@ import {
 import { Separator } from '@/components/ui/separator';
 import {
   Sun,
-  Droplets,
   Wind,
   Search,
   Loader,
-  type LucideIcon,
   Thermometer,
 } from 'lucide-react';
 import { Input } from '@/components/ui/input';
@@ -29,8 +27,8 @@ import { getWeatherIcon, formatDay, formatFullDate, getWeatherDescription } from
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 
 export default function PrevisaoDoClimaPage() {
-  const [city, setCity] = useState('São Paulo');
-  const [searchCity, setSearchCity] = useState('São Paulo');
+  const [city, setCity] = useState('');
+  const [searchCity, setSearchCity] = useState('Goiânia');
   const [weatherData, setWeatherData] = useState<WeatherOutput | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -38,6 +36,7 @@ export default function PrevisaoDoClimaPage() {
   const fetchWeather = async (cityToFetch: string) => {
     setLoading(true);
     setError(null);
+    setSearchCity(cityToFetch); // Update input field
     try {
       const data = await getWeatherData({ city: cityToFetch });
       if (data) {
@@ -56,12 +55,14 @@ export default function PrevisaoDoClimaPage() {
   };
 
   useEffect(() => {
-    fetchWeather(city);
+    fetchWeather('Goiânia');
   }, []);
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
-    fetchWeather(searchCity);
+    if (searchCity.trim()) {
+      fetchWeather(searchCity);
+    }
   };
   
   const CurrentWeatherIcon = weatherData?.previsao[0]?.tempo ? getWeatherIcon(weatherData.previsao[0].tempo) : Sun;
@@ -101,7 +102,7 @@ export default function PrevisaoDoClimaPage() {
       </Card>
 
       {error && (
-        <Alert variant="destructive">
+        <Alert variant="destructive" className="mb-6">
           <AlertTitle>Erro</AlertTitle>
           <AlertDescription>{error}</AlertDescription>
         </Alert>
@@ -110,37 +111,38 @@ export default function PrevisaoDoClimaPage() {
       {loading && !error && (
          <div className="flex justify-center items-center p-10">
             <Loader className="h-8 w-8 animate-spin text-primary" />
+            <span className="ml-4 text-muted-foreground">Buscando...</span>
          </div>
       )}
 
       {!loading && !error && weatherData && (
-        <Card className="w-full">
+        <Card className="w-full animate-fade-in">
           <CardHeader>
-            <CardTitle>
+            <CardTitle className="text-2xl sm:text-3xl">
               Previsão para {weatherData.nome}, {weatherData.uf}
             </CardTitle>
             <CardDescription>{formatFullDate(weatherData.atualizacao)}</CardDescription>
           </CardHeader>
           <CardContent className="space-y-6">
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-6 p-6 bg-primary/10 rounded-lg">
+            <div className="flex flex-col sm:flex-row items-center justify-between gap-6 p-4 sm:p-6 bg-primary/10 rounded-lg">
               <div className="flex items-center gap-4">
-                <CurrentWeatherIcon className="w-16 h-16 text-accent" />
+                <CurrentWeatherIcon className="w-16 h-16 sm:w-20 sm:h-20 text-accent" />
                 <div>
-                  <p className="text-6xl font-bold">{currentTemp}°C</p>
-                  <p className="text-lg text-muted-foreground">
+                  <p className="text-5xl sm:text-6xl font-bold">{currentTemp}°C</p>
+                  <p className="text-base sm:text-lg text-muted-foreground">
                     {getWeatherDescription(weatherData.previsao[0].tempo)}
                   </p>
                 </div>
               </div>
-              <div className="flex gap-6 text-sm text-muted-foreground">
+              <div className="flex gap-4 sm:gap-6 text-sm text-muted-foreground">
                 <div className="flex items-center gap-2">
-                  <Thermometer className="w-4 h-4" />
+                  <Thermometer className="w-4 h-4 text-red-500" />
                   <span>
                     Máx: {weatherData.previsao[0].maxima}°
                   </span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Thermometer className="w-4 h-4" />
+                  <Thermometer className="w-4 h-4 text-blue-500" />
                   <span>
                     Mín: {weatherData.previsao[0].minima}°
                   </span>
@@ -152,7 +154,7 @@ export default function PrevisaoDoClimaPage() {
 
             <div>
               <h3 className="text-lg font-semibold mb-4">Próximos dias</h3>
-              <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
                 {weatherData.previsao.slice(1, 5).map((forecast) => {
                    const ForecastIcon = getWeatherIcon(forecast.tempo);
                    return (
@@ -160,13 +162,13 @@ export default function PrevisaoDoClimaPage() {
                     key={forecast.dia}
                     className="flex flex-col items-center justify-center p-4 text-center bg-background"
                   >
-                    <p className="font-semibold text-lg">{formatDay(forecast.dia)}</p>
+                    <p className="font-semibold text-base sm:text-lg">{formatDay(forecast.dia)}</p>
                     <ForecastIcon className="w-10 h-10 my-2 text-primary" />
-                    <div className='flex gap-2'>
-                        <p className="font-bold text-md text-red-500">{forecast.maxima}°</p>
-                        <p className="font-bold text-md text-blue-500">{forecast.minima}°</p>
+                    <div className='flex gap-2 text-sm sm:text-base'>
+                        <p className="font-bold text-foreground/80">{forecast.maxima}°</p>
+                        <p className="font-bold text-muted-foreground/80">{forecast.minima}°</p>
                     </div>
-                    <p className="text-xs text-muted-foreground mt-1">
+                    <p className="text-xs text-muted-foreground mt-1 text-center">
                       {getWeatherDescription(forecast.tempo)}
                     </p>
                   </Card>
