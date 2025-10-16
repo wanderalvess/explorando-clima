@@ -31,29 +31,31 @@ export function SidebarNav() {
         <SidebarMenu>
           {navItems.map((item) => (
             <SidebarMenuItem key={item.href}>
-              <Link href={item.href} passHref>
-                <SidebarMenuButton
-                  asChild
-                  isActive={pathname === item.href}
-                  tooltip={item.title}
-                >
-                  <Link href={item.href}>
-                    <item.icon />
-                    <span>{item.title}</span>
-                  </Link>
-                </SidebarMenuButton>
-              </Link>
+              <SidebarMenuButton
+                asChild
+                isActive={pathname === item.href}
+                tooltip={item.title}
+              >
+                <Link href={item.href}>
+                  <item.icon />
+                  <span>{item.title}</span>
+                </Link>
+              </SidebarMenuButton>
             </SidebarMenuItem>
           ))}
         </SidebarMenu>
       </SidebarContent>
       <SidebarFooter>
         <div className="flex flex-col gap-1 text-sm p-2">
-            {footerNavItems.map((item) => (
-                 <Link key={item.href} href={item.href} className="text-muted-foreground hover:text-foreground transition-colors text-xs">
-                    {item.title}
-                 </Link>
-            ))}
+          {footerNavItems.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="text-muted-foreground hover:text-foreground transition-colors text-xs"
+            >
+              {item.title}
+            </Link>
+          ))}
         </div>
       </SidebarFooter>
     </div>
