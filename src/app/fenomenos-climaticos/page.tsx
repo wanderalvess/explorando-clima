@@ -1,29 +1,48 @@
 import { PageLayout } from "@/components/page-layout";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { content } from "@/lib/content";
+import {
+  Waves,
+  Cloudy,
+  Wind,
+  CloudSun,
+  CloudLightning,
+  type LucideIcon,
+} from "lucide-react";
+
+const iconMap: { [key: string]: LucideIcon } = {
+  "El Niño": Waves,
+  "La Niña": Waves,
+  Monções: Cloudy,
+  "Frentes (Fria e Quente)": CloudSun,
+  "Ciclones e Furacões": CloudLightning,
+};
 
 export default function FenomenosClimaticosPage() {
   const pageContent = content["fenomenos-climaticos"];
 
   return (
     <PageLayout title={pageContent.title} description={pageContent.description}>
-      <Accordion type="single" collapsible className="w-full">
-        {pageContent.items.map((item) => (
-          <AccordionItem key={item.name} value={item.name}>
-            <AccordionTrigger className="text-lg">
-              {item.name}
-            </AccordionTrigger>
-            <AccordionContent className="text-base text-muted-foreground leading-relaxed">
-              {item.description}
-            </AccordionContent>
-          </AccordionItem>
-        ))}
-      </Accordion>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {pageContent.items.map((item) => {
+          const Icon = iconMap[item.name] || Wind;
+          return (
+            <Card key={item.name}>
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <Icon className="h-5 w-5 text-primary" />
+                  {item.name}
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground leading-relaxed">
+                  {item.description}
+                </p>
+              </CardContent>
+            </Card>
+          );
+        })}
+      </div>
     </PageLayout>
   );
 }
