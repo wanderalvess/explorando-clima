@@ -213,16 +213,54 @@ export const content = {
   sobre: {
     title: 'Sobre o Aplicativo',
     description: 'Explorando o Clima foi criado para ser uma ferramenta educacional e informativa sobre meteorologia e climatologia.',
-    text: 'Nossa missão é desmistificar os conceitos relacionados ao tempo e ao clima, tornando o conhecimento científico acessível a todos. Acreditamos que entender os fenômeros que nos cercam é o primeiro passo para uma maior conscientização sobre as questões ambientais e a importância da preservação do nosso planeta.\n\nEste aplicativo foi desenvolvido com tecnologias modernas para oferecer uma experiência de usuário agradável e intuitiva. Explore as diferentes seções para aprender sobre os climas do Brasil, os tipos de nuvens, os fatores que influenciam o clima e muito mais.',
+    text: 'Nossa missão é desmistificar os conceitos relacionados ao tempo e ao clima, tornando o conhecimento científico acessível a todos. Acreditamos que entender os fenômenos que nos cercam é o primeiro passo para uma maior conscientização sobre as questões ambientais e a importância da preservação do nosso planeta.\n\nEste aplicativo foi desenvolvido com tecnologias modernas para oferecer uma experiência de usuário agradável e intuitiva. Explore as diferentes seções para aprender sobre os climas do Brasil, os tipos de nuvens, os fatores que influenciam o clima e muito mais.',
   },
   'termos-de-uso': {
     title: 'Termos de Uso',
     description: 'Ao utilizar o aplicativo "Explorando o Clima", você concorda com os seguintes termos e condições.',
-    text: '1. **Uso do Conteúdo**: Todo o conteúdo apresentado neste aplicativo é para fins educacionais e informativos. A reprodução não autorizada do material para fins comerciais é proibida.\n\n2. **Isenção de Responsabilidade**: As informações, incluindo dados de previsão do tempo, são fornecidas "como estão" e podem não ser totalmente precisas ou atualizadas. Não nos responsabilizamos por quaisquer decisões tomadas com base nas informações deste aplicativo.\n\n3. **Conduta do Usuário**: Você concorda em usar o aplicativo de maneira responsável e a não interferir em seu funcionamento ou na experiência de outros usuários.\n\n4. **Modificações nos Termos**: Reservamo-nos o direito de modificar estes termos a qualquer momento. As alterações entrarão em vigor imediatamente após a sua publicação no aplicativo.',
+    sections: [
+      {
+        title: '1. Uso do Conteúdo',
+        content: 'Todo o conteúdo apresentado neste aplicativo é para fins educacionais e informativos. A reprodução não autorizada do material para fins comerciais é proibida.'
+      },
+      {
+        title: '2. Isenção de Responsabilidade',
+        content: 'As informações, incluindo dados de previsão do tempo, são fornecidas "como estão" e podem não ser totalmente precisas ou atualizadas. Não nos responsabilizamos por quaisquer decisões tomadas com base nas informações deste aplicativo.'
+      },
+      {
+        title: '3. Conduta do Usuário',
+        content: 'Você concorda em usar o aplicativo de maneira responsável e a não interferir em seu funcionamento ou na experiência de outros usuários.'
+      },
+      {
+        title: '4. Modificações nos Termos',
+        content: 'Reservamo-nos o direito de modificar estes termos a qualquer momento. As alterações entrarão em vigor imediatamente após a sua publicação no aplicativo.'
+      }
+    ]
   },
   'politica-de-privacidade': {
     title: 'Política de Privacidade',
     description: 'Sua privacidade é importante para nós. Esta política descreve como coletamos, usamos e protegemos suas informações.',
-    text: '1. **Coleta de Informações**: Este aplicativo não coleta informações de identificação pessoal (como nome, e-mail ou localização) dos seus usuários. Podemos coletar dados anônimos de uso para melhorar a funcionalidade e a experiência do aplicativo.\n\n2. **Uso de Dados**: Os dados anônimos coletados são usados exclusivamente para análise de desempenho, identificação de bugs e planejamento de novas funcionalidades. Esses dados não são compartilhados com terceiros.\n\n3. **Cookies e Tecnologias Semelhantes**: O aplicativo não utiliza cookies ou outras tecnologias de rastreamento para coletar informações pessoais.\n\n4. **Segurança**: Empregamos medidas de segurança para proteger os dados anônimos coletados contra acesso não autorizado.\n\n5. **Contato**: Se tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco através dos canais disponibilizados na seção "Sobre".',
+    sections: [
+      {
+        title: '1. Coleta de Informações',
+        content: 'Este aplicativo não coleta informações de identificação pessoal (como nome, e-mail ou localização) dos seus usuários. Podemos coletar dados anônimos de uso para melhorar a funcionalidade e a experiência do aplicativo.'
+      },
+      {
+        title: '2. Uso de Dados',
+        content: 'Os dados anônimos coletados são usados exclusivamente para análise de desempenho, identificação de bugs e planejamento de novas funcionalidades. Esses dados não são compartilhados com terceiros.'
+      },
+      {
+        title: '3. Cookies e Tecnologias Semelhantes',
+        content: 'O aplicativo não utiliza cookies ou outras tecnologias de rastreamento para coletar informações pessoais.'
+      },
+      {
+        title: '4. Segurança',
+        content: 'Empregamos medidas de segurança para proteger os dados anônimos coletados contra acesso não autorizado.'
+      },
+      {
+        title: '5. Contato',
+        content: 'Se tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco através dos canais disponibilizados na seção "Sobre".'
+      }
+    ]
   },
 };

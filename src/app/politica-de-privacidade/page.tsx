@@ -5,19 +5,15 @@ export default function PoliticaDePrivacidadePage() {
   const pageContent = content["politica-de-privacidade"];
   return (
     <PageLayout title={pageContent.title} description={pageContent.description}>
-      <div className="prose max-w-none text-muted-foreground dark:prose-invert prose-p:leading-relaxed prose-li:text-muted-foreground">
-        {pageContent.text.split("\n\n").map((paragraph, index) => {
-          if (paragraph.startsWith("1.")){
-            return (
-              <ol key={index} className="space-y-2">
-                {paragraph.split('\n').map((item, i) => (
-                  <li key={i}>{item.substring(item.indexOf('.') + 2)}</li>
-                ))}
-              </ol>
-            )
-          }
-          return <p key={index}>{paragraph}</p>
-        })}
+      <div className="prose max-w-none text-muted-foreground dark:prose-invert prose-p:leading-relaxed prose-li:text-muted-foreground prose-headings:text-foreground">
+        {pageContent.sections.map((section, index) => (
+          <div key={index}>
+            <h3 className="text-xl font-semibold">{section.title}</h3>
+            {section.content.split("\n").map((paragraph, pIndex) => (
+              <p key={pIndex}>{paragraph}</p>
+            ))}
+          </div>
+        ))}
       </div>
     </PageLayout>
   );
