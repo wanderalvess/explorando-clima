@@ -25,7 +25,7 @@ import {
 import { getWeatherIcon, formatDay, formatFullDate, getWeatherDescription } from '@/lib/weather-utils';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 
-export default function PrevisaoDoClimaPage() {
+export default function PrevisaoDoTempoPage() {
   const [city, setCity] = useState('Goiânia');
   const [searchCity, setSearchCity] = useState('Goiânia');
   const [weatherData, setWeatherData] = useState<WeatherOutput | null>(null);
@@ -70,7 +70,7 @@ export default function PrevisaoDoClimaPage() {
 
   return (
     <PageLayout
-      title="Previsão do Clima"
+      title="Previsão do Tempo"
       description="Pesquise por uma cidade e veja a previsão do tempo para os próximos dias."
     >
       <div className="w-full space-y-6">

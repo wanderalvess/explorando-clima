@@ -26,7 +26,7 @@ export const navItems: NavItem[] = [
     description: 'Navegue pelas principais seções do aplicativo.',
   },
   {
-    title: 'Previsão do Clima',
+    title: 'Previsão do Tempo',
     href: '/previsao-do-clima',
     icon: CalendarDays,
     description: 'Pesquise e veja a previsão do tempo para sua cidade.',
