@@ -159,20 +159,20 @@ export default function PrevisaoDoTempoPage() {
                   {weatherData.previsao.slice(1, 5).map((forecast) => {
                      const ForecastIcon = getWeatherIcon(forecast.tempo);
                      return (
-                    <Card
-                      key={forecast.dia}
-                      className="flex flex-col items-center justify-center p-4 text-center bg-background"
-                    >
-                      <p className="font-semibold text-base sm:text-lg">{formatDay(forecast.dia)}</p>
-                      <ForecastIcon className="w-10 h-10 my-2 text-primary" />
-                      <div className='flex gap-2 text-sm sm:text-base'>
-                          <p className="font-bold text-foreground/80">{forecast.maxima}°</p>
-                          <p className="font-bold text-muted-foreground/80">{forecast.minima}°</p>
+                      <div
+                        key={forecast.dia}
+                        className="flex flex-col items-center justify-center p-4 text-center rounded-lg bg-background border"
+                      >
+                        <p className="font-semibold text-base sm:text-lg">{formatDay(forecast.dia)}</p>
+                        <ForecastIcon className="w-10 h-10 my-2 text-primary" />
+                        <div className='flex gap-2 text-sm sm:text-base'>
+                            <p className="font-bold text-foreground/80">{forecast.maxima}°</p>
+                            <p className="font-bold text-muted-foreground/80">{forecast.minima}°</p>
+                        </div>
+                        <p className="text-xs text-muted-foreground mt-1 text-center">
+                          {getWeatherDescription(forecast.tempo)}
+                        </p>
                       </div>
-                      <p className="text-xs text-muted-foreground mt-1 text-center">
-                        {getWeatherDescription(forecast.tempo)}
-                      </p>
-                    </Card>
                   )})}
                 </div>
               </div>
