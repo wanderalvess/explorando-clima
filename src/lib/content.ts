@@ -482,6 +482,32 @@ export const content = {
       }
     ]
   },
+  'instrumentos-meteorologicos': {
+    title: 'Instrumentos Meteorológicos',
+    description: 'Conheça as ferramentas que os meteorologistas usam para medir as condições atmosféricas e prever o tempo.',
+    instruments: [
+      {
+        name: 'Termômetro',
+        description: 'Mede a temperatura do ar. É um dos instrumentos mais básicos e essenciais, indicando o quão quente ou frio está o ambiente.'
+      },
+      {
+        name: 'Barômetro',
+        description: 'Utilizado para medir a pressão atmosférica. Variações na pressão podem indicar mudanças iminentes no tempo; uma queda na pressão geralmente precede o mau tempo.'
+      },
+      {
+        name: 'Higrômetro',
+        description: 'Mede a umidade relativa do ar, ou seja, a quantidade de vapor de água presente na atmosfera. É crucial para prever a possibilidade de chuva, nevoeiro ou orvalho.'
+      },
+      {
+        name: 'Anemômetro',
+        description: 'Mede a velocidade do vento. Geralmente, consiste em conchas que giram com o vento, e a velocidade dessa rotação determina a velocidade do vento.'
+      },
+      {
+        name: 'Pluviômetro',
+        description: 'Coleta e mede a quantidade de precipitação (chuva) que caiu em uma determinada área durante um período de tempo específico.'
+      }
+    ]
+  },
   sobre: {
     title: 'Sobre o Aplicativo',
     description: 'Bem-vindo ao Explorando o Clima!',

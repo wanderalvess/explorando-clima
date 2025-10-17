@@ -12,6 +12,7 @@ import {
   Camera,
   Building2,
   DraftingCompass,
+  Microscope,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -93,6 +94,12 @@ export const navItems: NavItem[] = [
     href: '/como-a-previsao-e-feita',
     icon: DraftingCompass,
     description: 'Descubra a ciência e a tecnologia por trás da previsão do tempo.'
+  },
+  {
+    title: 'Instrumentos Meteorológicos',
+    href: '/instrumentos-meteorologicos',
+    icon: Microscope,
+    description: 'Conheça as ferramentas usadas para medir as condições do tempo.'
   }
 ];
 
