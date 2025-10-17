@@ -45,7 +45,7 @@ const weatherFlow = ai.defineFlow(
         .replace(/[\u0300-\u036f]/g, '');
 
       // 1. Find city ID
-      const citySearchUrl = `http://servicos.cptec.inpe.br/XML/listaCidades?city=${encodeURIComponent(
+      const citySearchUrl = `https://servicos.cptec.inpe.br/XML/listaCidades?city=${encodeURIComponent(
         normalizedCity
       )}`;
       const citySearchResponse = await fetch(citySearchUrl);
@@ -80,7 +80,7 @@ const weatherFlow = ai.defineFlow(
 
 
       // 2. Fetch weather forecast
-      const forecastUrl = `http://servicos.cptec.inpe.br/XML/cidade/${cityId}/previsao.xml`;
+      const forecastUrl = `https://servicos.cptec.inpe.br/XML/cidade/${cityId}/previsao.xml`;
       const forecastResponse = await fetch(forecastUrl);
       if (!forecastResponse.ok) {
         console.error('Error fetching forecast:', forecastResponse.statusText);
