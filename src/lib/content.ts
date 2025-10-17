@@ -275,7 +275,7 @@ export const content = {
           },
           {
             name: 'Altocumulus Volutus (Ac vol)',
-            description: 'Uma nuvem cilíndrica e horizontal que rola lentamente no céu. É um fenômeno raro e impressionante, muitas vezes solitário e de grande beleza.',
+            description: 'Uma nuvem cilíndrica e horizontal que rola slowly no céu. É um fenômeno raro e impressionante, muitas vezes solitário e de grande beleza.',
             image: 'https://i.postimg.cc/pTvNQyW4/altocumulus-volutus.jpg'
           },
         ],
