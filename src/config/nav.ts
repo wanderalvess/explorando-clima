@@ -9,6 +9,7 @@ import {
   CloudSun,
   CalendarDays,
   Bot,
+  Camera,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -36,6 +37,12 @@ export const navItems: NavItem[] = [
     href: '/clima-interativo',
     icon: Bot,
     description: 'Converse com um especialista em IA sobre o clima.',
+  },
+  {
+    title: 'Identificador de Nuvens',
+    href: '/identificador-de-nuvens',
+    icon: Camera,
+    description: 'Envie uma foto e deixe a IA identificar o tipo de nuvem.',
   },
   {
     title: 'Climas do Brasil',
