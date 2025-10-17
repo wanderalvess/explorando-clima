@@ -180,6 +180,9 @@ export default function PrevisaoDoTempoPage() {
           </Card>
         )}
       </div>
+      <p className="text-xs text-center text-muted-foreground mt-4 px-4">
+        As informações de previsão do tempo são obtidas do CPTEC/INPE (Centro de Previsão de Tempo e Estudos Climáticos / Instituto Nacional de Pesquisas Espaciais).
+      </p>
     </PageLayout>
   );
 }
