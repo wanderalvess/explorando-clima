@@ -464,6 +464,24 @@ export const content = {
       },
     ],
   },
+  'como-a-previsao-e-feita': {
+    title: 'Como a Previsão é Feita',
+    description: 'Descubra a fascinante ciência e tecnologia por trás de saber se você precisará de um guarda-chuva amanhã.',
+    steps: [
+      {
+        title: '1. Coleta de Dados Globais',
+        text: 'Tudo começa com a coleta de uma quantidade massiva de dados sobre o estado atual da atmosfera. Isso é feito por uma rede global de satélites meteorológicos, estações em terra, navios, boias oceânicas, balões meteorológicos e radares. Essas ferramentas medem constantemente a temperatura, pressão, umidade, velocidade do vento e outras variáveis essenciais.',
+      },
+      {
+        title: '2. Modelagem por Supercomputadores',
+        text: 'Os dados coletados são inseridos em modelos numéricos complexos que rodam em alguns dos supercomputadores mais poderosos do mundo. Esses modelos usam equações matemáticas e físicas para simular o comportamento da atmosfera e prever como ela evoluirá nas próximas horas e dias.',
+      },
+      {
+        title: '3. Análise e Interpretação Humana',
+        text: 'A previsão não é totalmente automatizada. Meteorologistas experientes analisam os resultados de vários modelos computacionais, comparam com seu conhecimento das condições locais e usam sua experiência para refinar e ajustar a previsão. Eles são a peça final que traduz dados complexos na previsão que recebemos em nossos aplicativos e telejornais.',
+      }
+    ]
+  },
   sobre: {
     title: 'Sobre o Aplicativo',
     description: 'Bem-vindo ao Explorando o Clima!',
@@ -554,5 +572,3 @@ export const content = {
     ],
   },
 };
-
-    

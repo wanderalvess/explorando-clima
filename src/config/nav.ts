@@ -11,6 +11,7 @@ import {
   Bot,
   Camera,
   Building2,
+  DraftingCompass,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -87,6 +88,12 @@ export const navItems: NavItem[] = [
     icon: Building2,
     description: 'Como o ambiente urbano e o clima se influenciam mutuamente.',
   },
+  {
+    title: 'Como a Previsão é Feita',
+    href: '/como-a-previsao-e-feita',
+    icon: DraftingCompass,
+    description: 'Descubra a ciência e a tecnologia por trás da previsão do tempo.'
+  }
 ];
 
 export const footerNavItems: { title: string; href: string }[] = [
