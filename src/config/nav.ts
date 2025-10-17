@@ -13,6 +13,7 @@ import {
   Building2,
   DraftingCompass,
   Microscope,
+  MessageSquare,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -107,6 +108,10 @@ export const footerNavItems: { title: string; href: string }[] = [
   {
     title: 'Sobre o Aplicativo',
     href: '/sobre',
+  },
+  {
+    title: 'Feedback',
+    href: '/feedback',
   },
   {
     title: 'Termos de Uso',
