@@ -157,6 +157,9 @@ export default function ClimaInterativoPage() {
           </form>
         </div>
       </div>
+       <p className="text-xs text-center text-muted-foreground mt-4 px-4">
+        O Clima Interativo é uma funcionalidade experimental. As respostas são geradas por Inteligência Artificial e podem conter imprecisões. Verifique informações importantes.
+      </p>
     </PageLayout>
   );
 }
