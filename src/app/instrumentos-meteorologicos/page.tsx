@@ -1,5 +1,5 @@
 import { PageLayout } from "@/components/page-layout";
-import { Card, CardContent } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { content } from "@/lib/content";
 import {
   Thermometer,
@@ -23,30 +23,28 @@ export default function InstrumentosMeteorologicosPage() {
 
   return (
     <PageLayout title={pageContent.title} description={pageContent.description}>
-      <Card>
-        <CardContent className="p-4 sm:p-6">
-          <ul className="space-y-6">
-            {pageContent.instruments.map((instrument) => {
-              const Icon = icons[instrument.name] || Thermometer;
-              return (
-                <li key={instrument.name} className="flex flex-col sm:flex-row items-start gap-4">
-                  <div className="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-lg bg-primary/10 text-primary mt-1">
-                    <Icon className="h-6 w-6" />
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {pageContent.instruments.map((instrument) => {
+          const Icon = icons[instrument.name] || Thermometer;
+          return (
+            <Card key={instrument.name}>
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2 text-lg">
+                  <div className="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-primary/10 text-primary">
+                    <Icon className="h-5 w-5" />
                   </div>
-                  <div className="flex-1">
-                    <h3 className="text-lg font-semibold text-foreground">
-                      {instrument.name}
-                    </h3>
-                    <p className="text-sm sm:text-base text-muted-foreground">
-                      {instrument.description}
-                    </p>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        </CardContent>
-      </Card>
+                  {instrument.name}
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
+                  {instrument.description}
+                </p>
+              </CardContent>
+            </Card>
+          );
+        })}
+      </div>
     </PageLayout>
   );
 }
