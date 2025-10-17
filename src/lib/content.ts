@@ -47,6 +47,10 @@ export const content = {
         title: 'Analogia Simples',
         text: 'Uma boa analogia é pensar no tempo como o seu humor em um dia específico (você pode estar feliz, triste, irritado), enquanto o clima é a sua personalidade (o seu padrão de humor ao longo do tempo, como ser geralmente otimista ou pessimista).',
       },
+      {
+        title: 'Exemplos Práticos',
+        text: 'Tempo: "A previsão para amanhã é de sol com máxima de 25°C e pancadas de chuva no fim da tarde." | Clima: "O clima da nossa cidade é subtropical, com verões quentes e invernos amenos, e a média de chuva em abril é de 90mm."',
+      }
     ],
   },
   'fatores-climaticos': {
@@ -120,7 +124,7 @@ export const content = {
   },
   'sobre-as-nuvens': {
     title: 'Sobre as Nuvens',
-    description: 'Visíveis no céu, as nuvens são muito mais do que simples "algodões". Descubra o que são, como se originam e suas cores.',
+    description: 'Visíveis no céu, as nuvens são muito mais do que simples "algodões". Descubra o que são, como se originam e por que flutuam.',
     sections: [
       {
         title: 'O que são Nuvens?',

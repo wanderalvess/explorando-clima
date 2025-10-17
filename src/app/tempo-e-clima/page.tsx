@@ -1,12 +1,13 @@
 import { PageLayout } from "@/components/page-layout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { content } from "@/lib/content";
-import { Clock, Thermometer, Lightbulb } from "lucide-react";
+import { Clock, Thermometer, Lightbulb, ClipboardList } from "lucide-react";
 
 const icons: { [key: string]: React.ElementType } = {
   'O que é Tempo?': Thermometer,
   'O que é Clima?': Clock,
   'Analogia Simples': Lightbulb,
+  'Exemplos Práticos': ClipboardList,
 };
 
 
