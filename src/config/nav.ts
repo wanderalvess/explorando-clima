@@ -8,7 +8,7 @@ import {
   Cloud,
   CloudSun,
   CalendarDays,
-  Search,
+  Bot,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -30,6 +30,12 @@ export const navItems: NavItem[] = [
     href: '/previsao-do-clima',
     icon: CalendarDays,
     description: 'Pesquise e veja a previsão do tempo para sua cidade.',
+  },
+  {
+    title: 'Clima Interativo',
+    href: '/clima-interativo',
+    icon: Bot,
+    description: 'Converse com um especialista em IA sobre o clima.',
   },
   {
     title: 'Climas do Brasil',
