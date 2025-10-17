@@ -25,7 +25,7 @@ export default function Home() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-6">
         {features.map((item) => (
           <Link href={item.href} key={item.title} className="group">
-            <Card className="h-full transform transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:border-primary/50 flex flex-col">
+            <Card className="h-full flex flex-col shadow-md transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:border-primary/50">
               <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                 <CardTitle className="text-base font-medium">
                   {item.title}
