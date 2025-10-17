@@ -18,20 +18,26 @@ type SatelliteChannel = {
 const BASE_URL = 'https://img.cptec.inpe.br/goes/goes16/retangulo_americasul';
 
 // Função para obter a data e hora UTC em um determinado formato
-const getUtcTimestamp = (date: Date) => {
+const getUtcTimestampParts = (date: Date) => {
   const year = date.getUTCFullYear();
   const month = (date.getUTCMonth() + 1).toString().padStart(2, '0');
   const day = date.getUTCDate().toString().padStart(2, '0');
   const hour = date.getUTCHours().toString().padStart(2, '0');
+  // Arredonda os minutos para baixo para o múltiplo de 10 mais próximo (ex: 48 -> 40, 41 -> 40)
   const minutes = (Math.floor(date.getUTCMinutes() / 10) * 10).toString().padStart(2, '0');
   return { year, month, day, hour, minutes };
 };
 
 // Gera a URL para um determinado canal e data
 const generateImageUrl = (channelId: string, date: Date) => {
-  const { year, month, day, hour, minutes } = getUtcTimestamp(date);
-  return `${BASE_URL}/${channelId}/${year}/${month}/${day}/${hour}${minutes}.jpg`;
+  const { year, month, day, hour, minutes } = getUtcTimestampParts(date);
+  const timestamp = `${year}${month}${day}${hour}${minutes}`;
+  // Formato de nome de arquivo corrigido, por exemplo: g16_realcado_202407302210_retangulo_americasul.jpg
+  const filename = `g16_${channelId}_${timestamp}_retangulo_americasul.jpg`;
+  // A URL correta inclui o caminho completo com o nome do arquivo
+  return `${BASE_URL}/${channelId}/${year}/${month}/${day}/${filename}`;
 };
+
 
 const satelliteChannels: SatelliteChannel[] = [
   {
@@ -72,21 +78,26 @@ export default function SateliteAoVivoPage() {
       const url = generateImageUrl(channelId, dateToTry);
       
       try {
-        const response = await fetch(url, { method: 'HEAD' });
-        if (response.ok) {
-          setImageUrl(url);
-          foundImage = true;
-          break; 
-        }
+        // Usa o modo "no-cors" para verificar a existência da imagem, 
+        // já que uma requisição HEAD completa pode ser bloqueada por CORS.
+        const response = await fetch(url, { method: 'HEAD', mode: 'no-cors' });
+        
+        // Com 'no-cors', o status é 0, então apenas tentamos carregar a imagem se não houver erro.
+        // Se a imagem não existir, o componente Image acionará o onError.
+        setImageUrl(url);
+        foundImage = true;
+        break; 
+        
       } catch (e) {
         // Ignora erros de fetch (CORS, network), pois a próxima tentativa pode funcionar
       }
     }
 
     if (!foundImage) {
+        // Se após todas as tentativas nenhuma imagem for encontrada, definimos o erro.
         setError(`A imagem mais recente para este canal pode ainda não estar disponível. Tente novamente em alguns minutos.`);
+        setIsLoading(false);
     }
-    // O estado de loading é tratado no onLoad/onError do componente Image
   }, []);
 
   useEffect(() => {
@@ -113,7 +124,7 @@ export default function SateliteAoVivoPage() {
             
             <TabsContent value={activeChannelId} className="space-y-4">
               <div className="aspect-video w-full bg-muted/30 border-2 border-dashed rounded-lg flex items-center justify-center relative overflow-hidden">
-                {(isLoading || !imageUrl) && !error && (
+                {isLoading && !error && (
                     <div className="absolute inset-0 flex flex-col items-center justify-center text-muted-foreground z-10 bg-background/50 backdrop-blur-sm">
                         <Loader className="h-8 w-8 animate-spin" />
                         <p className="mt-2 text-sm">Carregando imagem...</p>
@@ -136,8 +147,8 @@ export default function SateliteAoVivoPage() {
                     className="object-contain"
                     onLoad={() => setIsLoading(false)}
                     onError={() => {
-                        // Este onError é um fallback caso a verificação HEAD passe mas o GET falhe
-                        setError(`Falha ao carregar a imagem de ${imageUrl}.`);
+                        // Este onError é acionado se a imagem não puder ser carregada
+                        setError(`Não foi possível carregar a imagem. O link pode estar quebrado ou indisponível no momento.`);
                         setIsLoading(false);
                     }}
                     priority
