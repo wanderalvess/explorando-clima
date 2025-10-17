@@ -1,12 +1,13 @@
 import { PageLayout } from "@/components/page-layout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { content } from "@/lib/content";
-import { Cloud, Droplets, Wind, type LucideIcon } from "lucide-react";
+import { Cloud, Droplets, Wind, Palette, type LucideIcon } from "lucide-react";
 
 const icons: { [key: string]: LucideIcon } = {
   'O que são Nuvens?': Droplets,
   'Como as Nuvens se Formam?': Cloud,
   'Por que elas Flutuam?': Wind,
+  'As Cores das Nuvens': Palette,
 };
 
 export default function SobreAsNuvensPage() {

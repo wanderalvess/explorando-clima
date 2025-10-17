@@ -120,7 +120,7 @@ export const content = {
   },
   'sobre-as-nuvens': {
     title: 'Sobre as Nuvens',
-    description: 'Visíveis no céu, as nuvens são muito mais do que simples "algodões". Descubra o que são e como se originam.',
+    description: 'Visíveis no céu, as nuvens são muito mais do que simples "algodões". Descubra o que são, como se originam e suas cores.',
     sections: [
       {
         title: 'O que são Nuvens?',
@@ -132,7 +132,11 @@ export const content = {
       },
       {
         title: 'Por que elas Flutuam?',
-        text: 'Apesar de serem compostas por toneladas de água, as nuvens flutuam porque as gotículas individuais são extremamente leves. Além disso, elas são sustentadas por correntes de ar ascendentes. Uma nuvem só "cai" na forma de chuva, neve ou granizo quando as gotículas de água ou cristais de gelo se tornam grandes e pesados o suficiente para vencer a força das correntes de ar ascendentes.',
+        text: 'Apesar de serem compostas por toneladas de água, as nuvens flutuam porque as gotículas individuais são extremamente leves e são sustentadas por correntes de ar ascendentes. Uma nuvem só "cai" na forma de chuva, neve ou granizo quando as gotículas de água ou cristais de gelo se tornam grandes e pesados o suficiente para vencer a força dessas correntes de ar.',
+      },
+      {
+        title: 'As Cores das Nuvens',
+        text: 'A cor de uma nuvem nos dá pistas sobre o que está acontecendo dentro dela. Elas são brancas porque as gotículas de água espalham a luz do sol em todas as direções de forma igual. Quando a nuvem se torna mais espessa e densa, menos luz solar consegue atravessá-la, fazendo com que sua base pareça cinza ou escura. No nascer ou no pôr do sol, elas podem exibir tons incríveis de vermelho, laranja e rosa, pois a luz solar atravessa uma porção maior da atmosfera e as nuvens refletem essas cores.',
       },
     ],
   },
