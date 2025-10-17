@@ -10,6 +10,7 @@ import {
   CalendarDays,
   Bot,
   Camera,
+  Building2,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -79,6 +80,12 @@ export const navItems: NavItem[] = [
     href: '/tipos-de-nuvens',
     icon: CloudSun,
     description: 'Descrições dos diferentes tipos de nuvens.',
+  },
+  {
+    title: 'Clima e Cidades',
+    href: '/clima-e-cidades',
+    icon: Building2,
+    description: 'Como o ambiente urbano e o clima se influenciam mutuamente.',
   },
 ];
 

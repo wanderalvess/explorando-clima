@@ -446,6 +446,24 @@ export const content = {
       },
     ],
   },
+  'clima-e-cidades': {
+    title: 'Clima e Cidades',
+    description: 'As áreas urbanas criam seus próprios microclimas e interagem de maneiras complexas com os padrões climáticos. Entenda essa dinâmica.',
+    sections: [
+      {
+        title: 'Ilhas de Calor Urbanas',
+        text: 'Cidades tendem a ser mais quentes que as áreas rurais vizinhas devido ao efeito "ilha de calor". Materiais como asfalto e concreto absorvem e retêm mais calor do sol do que a vegetação. Além disso, a atividade humana, como tráfego e ar condicionado, libera calor adicional, elevando as temperaturas locais.',
+      },
+      {
+        title: 'Inundações e Drenagem',
+        text: 'A vasta quantidade de superfícies impermeáveis (prédios, estradas, calçadas) nas cidades impede que a água da chuva seja absorvida pelo solo. Isso sobrecarrega os sistemas de drenagem, aumentando drasticamente o risco de inundações durante chuvas intensas.',
+      },
+      {
+        title: 'Poluição do Ar e Clima',
+        text: 'A concentração de indústrias e veículos nas cidades libera grandes quantidades de poluentes. Esses poluentes podem interagir com a luz solar e outros elementos atmosféricos, formando o "smog" (névoa fotoquímica), que reduz a visibilidade e afeta a saúde. Em certas condições, a poluição pode até influenciar a formação de nuvens e os padrões de chuva.',
+      },
+    ],
+  },
   sobre: {
     title: 'Sobre o Aplicativo',
     description: 'Bem-vindo ao Explorando o Clima!',
