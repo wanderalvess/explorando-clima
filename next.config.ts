@@ -34,12 +34,6 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
-      {
-        protocol: 'https',
-        hostname: 'img.cptec.inpe.br',
-        port: '',
-        pathname: '/**',
-      }
     ],
   },
 };

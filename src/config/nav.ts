@@ -14,7 +14,6 @@ import {
   DraftingCompass,
   Microscope,
   MessageSquare,
-  Satellite,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -42,12 +41,6 @@ export const navItems: NavItem[] = [
     href: '/clima-interativo',
     icon: Bot,
     description: 'Converse com um especialista em IA sobre o clima.',
-  },
-  {
-    title: 'Satélite ao Vivo',
-    href: '/satelite-ao-vivo',
-    icon: Satellite,
-    description: 'Veja imagens de satélite em tempo real da América do Sul.',
   },
   {
     title: 'Identificador de Nuvens',
