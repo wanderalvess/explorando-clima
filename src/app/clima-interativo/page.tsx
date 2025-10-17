@@ -27,12 +27,14 @@ export default function ClimaInterativoPage() {
   };
 
   const scrollToBottom = () => {
-    if (scrollAreaRef.current) {
-      scrollAreaRef.current.scrollTo({
-        top: scrollAreaRef.current.scrollHeight,
-        behavior: 'smooth',
-      });
-    }
+    setTimeout(() => {
+      if (scrollAreaRef.current) {
+        const viewport = scrollAreaRef.current.querySelector('div[data-radix-scroll-area-viewport]');
+        if (viewport) {
+          viewport.scrollTo({ top: viewport.scrollHeight, behavior: 'smooth' });
+        }
+      }
+    }, 100);
   };
 
   useEffect(() => {
@@ -102,13 +104,13 @@ export default function ClimaInterativoPage() {
                 )}
                 <div
                   className={cn(
-                    'max-w-md rounded-lg px-4 py-3 text-sm shadow-sm',
+                    'max-w-prose rounded-lg px-4 py-3 text-sm shadow-sm',
                     message.role === 'user'
                       ? 'bg-primary text-primary-foreground'
                       : 'bg-muted text-muted-foreground'
                   )}
                 >
-                  <p className="leading-relaxed">{message.content}</p>
+                  <p className="leading-relaxed whitespace-pre-wrap">{message.content}</p>
                 </div>
                 {message.role === 'user' && (
                   <Avatar className="h-8 w-8 bg-secondary text-secondary-foreground flex-shrink-0">

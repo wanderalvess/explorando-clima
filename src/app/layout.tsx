@@ -7,6 +7,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { footerNavItems } from "@/config/nav";
 import Link from "next/link";
 import { Sun } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Explorando o Clima",
@@ -32,7 +33,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-body antialiased">
+      <body className={cn("font-sans antialiased")}>
         <SidebarProvider>
           <div className="flex min-h-dvh">
             <Sidebar className="border-r">

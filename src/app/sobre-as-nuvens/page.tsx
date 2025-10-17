@@ -1,10 +1,10 @@
 import { PageLayout } from "@/components/page-layout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { content } from "@/lib/content";
-import { Cloud, HelpCircle, Wind } from "lucide-react";
+import { Cloud, Droplets, Wind, type LucideIcon } from "lucide-react";
 
-const icons: { [key: string]: React.ElementType } = {
-  'O que são Nuvens?': HelpCircle,
+const icons: { [key: string]: LucideIcon } = {
+  'O que são Nuvens?': Droplets,
   'Como as Nuvens se Formam?': Cloud,
   'Por que elas Flutuam?': Wind,
 };
@@ -16,7 +16,7 @@ export default function SobreAsNuvensPage() {
     <PageLayout title={pageContent.title} description={pageContent.description}>
       <div className="space-y-6">
         {pageContent.sections.map((section) => {
-          const Icon = icons[section.title] || HelpCircle;
+          const Icon = icons[section.title] || Droplets;
           return (
             <Card key={section.title}>
               <CardHeader>
