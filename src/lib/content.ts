@@ -505,6 +505,18 @@ export const content = {
       {
         name: 'Pluviômetro',
         description: 'Coleta e mede a quantidade de precipitação (chuva) que caiu em uma determinada área durante um período de tempo específico.'
+      },
+      {
+        name: 'Heliógrafo',
+        description: 'Mede a duração do brilho solar em um determinado dia, registrando as horas em que o sol brilhou sem a obstrução de nuvens.'
+      },
+      {
+        name: 'Biruta',
+        description: 'Indica a direção do vento. É um instrumento simples, geralmente um cone de tecido, que aponta na direção para onde o vento está soprando.'
+      },
+      {
+        name: 'Barógrafo',
+        description: 'Um tipo de barômetro que registra continuamente as variações da pressão atmosférica ao longo do tempo, criando um gráfico.'
       }
     ]
   },

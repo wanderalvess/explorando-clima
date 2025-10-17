@@ -7,6 +7,9 @@ import {
   Droplets,
   Wind,
   CloudRain,
+  Sun,
+  Navigation,
+  AreaChart,
   type LucideIcon,
 } from "lucide-react";
 
@@ -16,6 +19,9 @@ const icons: { [key: string]: LucideIcon } = {
   Higrômetro: Droplets,
   Anemômetro: Wind,
   Pluviômetro: CloudRain,
+  Heliógrafo: Sun,
+  Biruta: Navigation,
+  Barógrafo: AreaChart,
 };
 
 export default function InstrumentosMeteorologicosPage() {
