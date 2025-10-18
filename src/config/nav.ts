@@ -1,5 +1,3 @@
-'use client';
-
 import {
   type LucideIcon,
   Home,
@@ -15,7 +13,6 @@ import {
   Building2,
   DraftingCompass,
   Microscope,
-  MessageSquare,
   Library,
 } from 'lucide-react';
 
