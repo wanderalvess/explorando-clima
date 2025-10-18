@@ -1,4 +1,5 @@
 
+
 export const content = {
   'climas-do-brasil': {
     title: 'Climas do Brasil',
@@ -613,4 +614,46 @@ export const content = {
       },
     ],
   },
+  'referencias': {
+    title: 'Referências e Materiais de Estudo',
+    description: 'Aprofunde seu conhecimento com esta coleção de links e documentos de fontes confiáveis sobre meteorologia e climatologia.',
+    items: [
+      {
+        title: 'CPTEC/INPE - Centro de Previsão de Tempo e Estudos Climáticos',
+        description: 'A principal fonte de dados meteorológicos e pesquisa climática do Brasil. Explore previsões, imagens de satélite, modelos e muito mais.',
+        href: 'http://www.cptec.inpe.br/',
+        source: 'CPTEC/INPE'
+      },
+      {
+        title: 'Atlas Internacional de Nuvens da OMM',
+        description: 'A referência global para a identificação e classificação de nuvens, mantido pela Organização Meteorológica Mundial (OMM).',
+        href: 'https://cloudatlas.wmo.int/en/index.html',
+        source: 'OMM'
+      },
+      {
+        title: 'Glossário de Termos Meteorológicos - INMET',
+        description: 'Um glossário completo do Instituto Nacional de Meteorologia com definições para centenas de termos técnicos da área.',
+        href: 'https://portal.inmet.gov.br/paginas/glossario',
+        source: 'INMET'
+      },
+      {
+        title: 'NASA Climate Change and Global Warming',
+        description: 'Portal da NASA com dados, artigos e recursos visuais sobre mudanças climáticas, aquecimento global e o estado do nosso planeta.',
+        href: 'https://climate.nasa.gov/',
+        source: 'NASA'
+      },
+      {
+        title: 'National Weather Service (NWS) - SciJinks',
+        description: 'Um site educacional da NOAA (Administração Nacional Oceânica e Atmosférica dos EUA) que explica o tempo e o clima de forma divertida e interativa.',
+        href: 'https://scijinks.gov/weather/',
+        source: 'NOAA'
+      },
+      {
+        title: 'Livro: Meteorologia: Noções Básicas',
+        description: 'Uma introdução abrangente aos conceitos fundamentais da meteorologia, amplamente utilizada em cursos de graduação no Brasil.',
+        href: 'https://www.ofitexto.com.br/livro/meteorologia-nocoes-basicas/',
+        source: 'Oficina de Textos'
+      }
+    ]
+  }
 };

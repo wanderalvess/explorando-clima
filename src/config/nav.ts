@@ -1,3 +1,5 @@
+'use client';
+
 import {
   type LucideIcon,
   Home,
@@ -14,6 +16,7 @@ import {
   DraftingCompass,
   Microscope,
   MessageSquare,
+  Library,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -101,6 +104,12 @@ export const navItems: NavItem[] = [
     href: '/instrumentos-meteorologicos',
     icon: Microscope,
     description: 'Conheça as ferramentas usadas para medir as condições do tempo.'
+  },
+  {
+    title: 'Referências',
+    href: '/referencias',
+    icon: Library,
+    description: 'Acesse materiais de estudo e fontes externas para aprofundar seu conhecimento.'
   }
 ];
 
