@@ -2,86 +2,86 @@
   "placeholderImages": [
     {
       "id": "hero-sky",
-      "description": "A beautiful blue sky with fluffy white clouds.",
-      "imageUrl": "https://picsum.photos/seed/101/1200/600",
+      "description": "Um lindo céu azul com nuvens brancas e fofas.",
+      "imageUrl": "https://i.postimg.cc/qR5Gg4R1/hero-sky.jpg",
       "imageHint": "sky clouds"
     },
     {
       "id": "brazil-map",
-      "description": "A stylized map of Brazil showing its different regions.",
-      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "description": "Um mapa estilizado do Brasil mostrando suas diferentes regiões.",
+      "imageUrl": "https://i.postimg.cc/KzYJ6r1B/brazil-map.jpg",
       "imageHint": "brazil map"
     },
     {
       "id": "clock-sun",
-      "description": "A clock superimposed on a sunny sky, representing time and weather.",
-      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "description": "Um relógio sobreposto a um céu ensolarado, representando tempo e clima.",
+      "imageUrl": "https://i.postimg.cc/sX4YxN1G/clock-sun.jpg",
       "imageHint": "clock sun"
     },
     {
       "id": "wind-vanes",
-      "description": "Wind vanes on a rooftop, indicating wind direction.",
-      "imageUrl": "https://picsum.photos/seed/104/600/400",
+      "description": "Cata-ventos no telhado, indicando a direção do vento.",
+      "imageUrl": "https://i.postimg.cc/tCNHwzBF/wind-vanes.jpg",
       "imageHint": "wind vanes"
     },
     {
       "id": "stormy-sky",
-      "description": "A dramatic stormy sky with dark clouds and lightning.",
-      "imageUrl": "https://picsum.photos/seed/105/600/400",
+      "description": "Um céu de tempestade dramático com nuvens escuras e raios.",
+      "imageUrl": "https://i.postimg.cc/d1hJzD2g/stormy-sky.jpg",
       "imageHint": "storm lightning"
     },
     {
       "id": "cloud-formation",
-      "description": "A close-up view of a large white cloud formation.",
-      "imageUrl": "https://picsum.photos/seed/106/600/400",
+      "description": "Uma visão de perto de uma grande formação de nuvens brancas.",
+      "imageUrl": "https://i.postimg.cc/xT3g3fQJ/cloud-formation.jpg",
       "imageHint": "cloud formation"
     },
     {
       "id": "cloud-types-chart",
-      "description": "An illustrative chart showing different types of clouds.",
-      "imageUrl": "https://picsum.photos/seed/107/600/400",
+      "description": "Um gráfico ilustrativo mostrando diferentes tipos de nuvens.",
+      "imageUrl": "https://i.postimg.cc/NGRz4bRb/cloud-types-chart.jpg",
       "imageHint": "cloud chart"
     },
     {
       "id": "weather-forecast-bg",
-      "description": "A background image suitable for a weather forecast, with a mix of sun and clouds.",
-      "imageUrl": "https://picsum.photos/seed/108/600/400",
+      "description": "Uma imagem de fundo adequada para uma previsão do tempo, com uma mistura de sol e nuvens.",
+      "imageUrl": "https://i.postimg.cc/wMPyL5gC/weather-forecast-bg.jpg",
       "imageHint": "weather forecast"
     },
     {
       "id": "about-us-image",
-      "description": "An abstract image representing data and information.",
-      "imageUrl": "https://picsum.photos/seed/109/600/400",
+      "description": "Uma imagem abstrata representando dados e informações.",
+      "imageUrl": "https://i.postimg.cc/13YvB0wq/about-us-image.jpg",
       "imageHint": "abstract data"
     },
     {
       "id": "legal-document",
-      "description": "A person reading a legal document.",
-      "imageUrl": "https://picsum.photos/seed/110/600/400",
+      "description": "Uma pessoa lendo um documento legal.",
+      "imageUrl": "https://i.postimg.cc/SRHk9VHV/legal-document.jpg",
       "imageHint": "legal document"
     },
     {
       "id": "cirrus-clouds",
-      "description": "High-altitude, wispy cirrus clouds in a clear blue sky.",
-      "imageUrl": "https://picsum.photos/seed/111/400/300",
+      "description": "Nuvens Cirrus finas e altas em um céu azul claro.",
+      "imageUrl": "https://i.postimg.cc/5tLdF8V8/cirrus1.jpg",
       "imageHint": "cirrus clouds"
     },
     {
       "id": "cumulus-clouds",
-      "description": "Fluffy, cotton-like cumulus clouds on a sunny day.",
-      "imageUrl": "https://picsum.photos/seed/112/400/300",
+      "description": "Nuvens Cumulus fofas, parecidas com algodão, em um dia ensolarado.",
+      "imageUrl": "https://i.postimg.cc/3R1qgBb0/cumulus.jpg",
       "imageHint": "cumulus clouds"
     },
     {
       "id": "stratus-clouds",
-      "description": "A gray, horizontal layer of stratus clouds, covering the entire sky.",
-      "imageUrl": "https://picsum.photos/seed/113/400/300",
+      "description": "Uma camada cinzenta e horizontal de nuvens Stratus, cobrindo todo o céu.",
+      "imageUrl": "https://i.postimg.cc/9MLx4frG/stratus-fractus.jpg",
       "imageHint": "stratus clouds"
     },
     {
       "id": "nimbus-clouds",
-      "description": "Dark, gray nimbus clouds that are associated with precipitation.",
-      "imageUrl": "https://picsum.photos/seed/114/400/300",
+      "description": "Nuvens Nimbus escuras e cinzentas que estão associadas à precipitação.",
+      "imageUrl": "https://i.postimg.cc/prfm4CZc/Nimbostratus.jpg",
       "imageHint": "nimbus clouds"
     }
   ]
