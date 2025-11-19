@@ -9,9 +9,13 @@ export default function TermosDeUsoPage() {
         {pageContent.sections.map((section, index) => (
           <div key={index}>
             <h3 className="text-xl font-semibold">{section.title}</h3>
-            {section.content.split("\n").map((paragraph, pIndex) => (
-              <p key={pIndex}>{paragraph}</p>
-            ))}
+            {Array.isArray(section.content) ? (
+              section.content.map((paragraph, pIndex) => (
+                <p key={pIndex}>{paragraph}</p>
+              ))
+            ) : (
+              <p>{section.content}</p>
+            )}
           </div>
         ))}
       </div>
