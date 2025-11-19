@@ -24,6 +24,7 @@ import {
 } from '@/ai/flows/weather-flow';
 import { getWeatherIcon, formatDay, formatFullDate, getWeatherDescription } from '@/lib/weather-utils';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
+import { UvIndexChart } from '@/components/uv-index-chart';
 
 export default function PrevisaoDoTempoPage() {
   const [city, setCity] = useState('Goiânia');
@@ -148,34 +149,51 @@ export default function PrevisaoDoTempoPage() {
                       Mín: {weatherData.previsao[0].minima}°
                     </span>
                   </div>
+                  <div className="flex items-center gap-2">
+                    <Sun className="w-4 h-4 text-yellow-500" />
+                    <span>
+                      IUV: {weatherData.previsao[0].iuv}
+                    </span>
+                  </div>
                 </div>
               </div>
 
               <Separator />
-
-              <div>
-                <h3 className="text-lg font-semibold mb-4">Próximos dias</h3>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-                  {weatherData.previsao.slice(1, 5).map((forecast) => {
-                     const ForecastIcon = getWeatherIcon(forecast.tempo);
-                     return (
-                      <div
-                        key={forecast.dia}
-                        className="flex flex-col items-center justify-center p-4 text-center rounded-lg bg-background border"
-                      >
-                        <p className="font-semibold text-base sm:text-lg">{formatDay(forecast.dia)}</p>
-                        <ForecastIcon className="w-10 h-10 my-2 text-primary" />
-                        <div className='flex gap-2 text-sm sm:text-base'>
-                            <p className="font-bold text-foreground/80">{forecast.maxima}°</p>
-                            <p className="font-bold text-muted-foreground/80">{forecast.minima}°</p>
+              
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div>
+                  <h3 className="text-lg font-semibold mb-4">Próximos dias</h3>
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                    {weatherData.previsao.slice(1, 5).map((forecast) => {
+                       const ForecastIcon = getWeatherIcon(forecast.tempo);
+                       return (
+                        <div
+                          key={forecast.dia}
+                          className="flex flex-col items-center justify-center p-4 text-center rounded-lg bg-background border"
+                        >
+                          <p className="font-semibold text-base sm:text-lg">{formatDay(forecast.dia)}</p>
+                          <ForecastIcon className="w-10 h-10 my-2 text-primary" />
+                          <div className='flex gap-2 text-sm sm:text-base'>
+                              <p className="font-bold text-foreground/80">{forecast.maxima}°</p>
+                              <p className="font-bold text-muted-foreground/80">{forecast.minima}°</p>
+                          </div>
+                          <p className="text-xs text-muted-foreground mt-1 text-center">
+                            {getWeatherDescription(forecast.tempo)}
+                          </p>
                         </div>
-                        <p className="text-xs text-muted-foreground mt-1 text-center">
-                          {getWeatherDescription(forecast.tempo)}
-                        </p>
-                      </div>
-                  )})}
+                    )})}
+                  </div>
+                </div>
+
+                <div>
+                   <h3 className="text-lg font-semibold mb-4">Índice Ultravioleta (IUV)</h3>
+                    <div className="h-60 w-full">
+                       <UvIndexChart data={weatherData.previsao.slice(0, 5)} />
+                    </div>
                 </div>
               </div>
+
+
             </CardContent>
           </Card>
         )}
