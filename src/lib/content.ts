@@ -627,7 +627,7 @@ export const content = {
       {
         title: 'Atlas Internacional de Nuvens da OMM',
         description: 'A referência global para a identificação e classificação de nuvens, mantido pela Organização Meteorológica Mundial (OMM).',
-        href: 'https://cloudatlas.wmo.int/en/index.html',
+        href: 'https://cloudatlas.wmo.int/en/home.html',
         source: 'OMM'
       },
       {
@@ -643,15 +643,15 @@ export const content = {
         source: 'NASA'
       },
       {
-        title: 'National Weather Service (NWS) - SciJinks',
-        description: 'Um site educacional da NOAA (Administração Nacional Oceânica e Atmosférica dos EUA) que explica o tempo e o clima de forma divertida e interativa.',
-        href: 'https://scijinks.gov/weather/',
+        title: 'NOAA - Recursos Educacionais',
+        description: 'Recursos educacionais, jogos e informações da NOAA (Administração Nacional Oceânica e Atmosférica dos EUA) para estudantes e educadores.',
+        href: 'https://www.nesdis.noaa.gov/about/k-12-education/mobile-friendly-educational-resources',
         source: 'NOAA'
       },
       {
-        title: 'Livro: Meteorologia: Noções Básicas',
-        description: 'Uma introdução abrangente aos conceitos fundamentais da meteorologia, amplamente utilizada em cursos de graduação no Brasil.',
-        href: 'https://www.ofitexto.com.br/livro/meteorologia-nocoes-basicas/',
+        title: 'Livro: Climatologia',
+        description: 'Uma introdução abrangente aos conceitos fundamentais da climatologia, amplamente utilizada em cursos de graduação no Brasil.',
+        href: 'https://www.ofitexto.com.br/climatologia/p',
         source: 'Oficina de Textos'
       }
     ]
