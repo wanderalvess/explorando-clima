@@ -633,7 +633,7 @@ export const content = {
       {
         title: 'Glossário de Termos Meteorológicos - INMET',
         description: 'Um glossário completo do Instituto Nacional de Meteorologia com definições para centenas de termos técnicos da área.',
-        href: 'https://portal.inmet.gov.br/paginas/glossario',
+        href: 'https://portal.inmet.gov.br/glossario',
         source: 'INMET'
       },
       {
